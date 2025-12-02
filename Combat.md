@@ -40,4 +40,4 @@
 - At 0 HP: unconscious
 - If killed: enter Death Dungeon vs Shade
 - Win = regain lost XP
-- Lose = XP lost permanently, respawn Lv.1 with perk
+- Lose =  Unused XP - stat points abilities lost permanently, respawn 
