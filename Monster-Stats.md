@@ -37,3 +37,19 @@
 | 6,500 XP     | Stormcaller Harpy    | Winged caster, thunder shrieks | **Lightning Screech** (AoE shock) | +1 Passive Ability (Magic/Faith) |
 | 9,000 XP     | Iron Golem           | Massive construct, dungeon guardian | **Crushing Blow** (2d10 dmg, knockback) | +1 Stat Point, Martial perk |
 | 16,000 XP    | Keeper’s Shade       | Mirror of the player      | **All abilities mirrored** | **Major Evolution** + Ultimate Power |
+
+
+# Boss Ability Reference
+
+| Mini-Boss Name       | Signature Ability | Damage Dice | Effect / Status | Pool Cost | Cooldown |
+|----------------------|-------------------|-------------|-----------------|-----------|----------|
+| Rusted Knight        | Shield Bash       | 1d8 + STR   | Stuns target for 1 round | 2 Martial | 2 rounds |
+| Ember Wraith         | Flame Lash        | 2d6 fire    | Burn (1d4 ongoing dmg)   | 3 Magic   | 2 rounds |
+| Venomfang Serpent    | Toxic Bite        | 1d10 poison | Poison (disadvantage on rolls) | 3 Stealth | 2 rounds |
+| Bone Collector       | Raise Dead        | —           | Summons 2 skeletons (1d6 dmg each) | 4 Faith  | 3 rounds |
+| Shadow Assassin      | Blink Strike      | 2d8 + DEX   | Teleport + advantage on attack | 3 Stealth | 2 rounds |
+| Guardian of Evolution| Judgment Slam     | 2d10 blunt  | AoE knockdown (all targets prone) | 5 Martial | 3 rounds |
+| Frost Revenant       | Frozen Grasp      | 1d8 cold    | Slow (movement halved)   | 3 Magic   | 2 rounds |
+| Stormcaller Harpy    | Lightning Screech | 2d6 lightning | AoE shock (disadvantage next attack) | 4 Magic | 3 rounds |
+| Iron Golem           | Crushing Blow     | 2d12 blunt  | Knockback 10 ft          | 5 Martial | 3 rounds |
+| Keeper’s Shade       | Mirror Strike     | Same as player | Copies player’s last ability | Same as player | Same as player |
