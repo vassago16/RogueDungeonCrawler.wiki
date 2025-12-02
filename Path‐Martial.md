@@ -1,5 +1,5 @@
 
-### ⚔️ Martial Path Abilities
+# ### ⚔️ Martial Path Abilities
 
 ## Tier 1 (Basic) – Cost 1–2
 1. Quick Strike (Active) – Cost: 1 Martial, Cooldown: 0 | 1d6 dmg
