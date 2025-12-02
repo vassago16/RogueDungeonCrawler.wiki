@@ -20,3 +20,20 @@
 | Shadow Assassin     | 28   | 15  | Dagger (2d6+3)  | S:18 / M:12                         | Sneak Attack (extra 2d6)       |
 | Ogre                | 59   | 14  | Club (2d8+4)    | M:20                               | Brutal strikes                 |
 | Wraith              | 45   | 16  | Life Drain (2d6+3 necrotic) | F:18 / S
+
+
+
+# Mini-Boss Encounters
+
+| XP Threshold | Mini-Boss Name       | Theme/Flavor             | Signature Ability         | Reward on Victory                  |
+|--------------|----------------------|--------------------------|---------------------------|------------------------------------|
+| 200 XP       | The Rusted Knight    | Fallen warrior, broken armor | **Shield Bash** (stuns for 1 round) | +1 Ability Unlock (Martial/Stealth) |
+| 600 XP       | Ember Wraith         | Fiery spirit haunting halls | **Flame Lash** (Burn, 1d6 ongoing) | +1 Stat Point, Fire Resistance perk |
+| 1,200 XP     | Venomfang Serpent    | Poisonous dungeon beast   | **Toxic Bite** (Poison, disadvantage on rolls) | +1 Ability Unlock (Magic/Faith) |
+| 1,800 XP     | The Bone Collector   | Necromancer with skeletal minions | **Raise Dead** (summons 2 skeletons) | +1 Passive Ability (Faith/Martial) |
+| 2,400 XP     | Shadow Assassin      | Stealthy killer, cloaked in darkness | **Blink Strike** (teleport + strike) | +1 Stat Point, Stealth perk |
+| 3,000 XP     | Guardian of Evolution | Dungeon sentinel at Lv.5 gate | **Judgment Slam** (AoE knockdown) | **Class Evolution** + Signature Power |
+| 4,000 XP     | Frost Revenant       | Icy undead knight         | **Frozen Grasp** (Slow + 1d8 cold dmg) | +1 Ability Unlock (Magic/Stealth) |
+| 6,500 XP     | Stormcaller Harpy    | Winged caster, thunder shrieks | **Lightning Screech** (AoE shock) | +1 Passive Ability (Magic/Faith) |
+| 9,000 XP     | Iron Golem           | Massive construct, dungeon guardian | **Crushing Blow** (2d10 dmg, knockback) | +1 Stat Point, Martial perk |
+| 16,000 XP    | Keeper’s Shade       | Mirror of the player      | **All abilities mirrored** | **Major Evolution** + Ultimate Power |
