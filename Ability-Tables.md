@@ -45,4 +45,23 @@
 - Short Rest: Restore 50% of each pool.
 - Long Rest: Restore all pools.
 
+| Round | Actions Taken                          | Martial Pool | Magic Pool | Faith Pool | Stealth Pool | Cooldowns Active                  |
+|-------|----------------------------------------|--------------|------------|------------|--------------|-----------------------------------|
+| 1     | Power Strike (2 pts), Elemental Bolt (3 pts) | 10 → 8       | 14 → 11    | 6           | 8            | Power Strike (1), Elemental Bolt (2) |
+| 2     | Arcane Shield (3 pts)                  | 8 +4 = 12    | 11 +5 = 13 | 6           | 8            | Power Strike ready, Elemental Bolt (1) |
+| 3     | Power Strike (2 pts)                   | 12 → 10      | 13 +5 = 18 | 6           | 8            | Elemental Bolt ready, Power Strike (1) |
+| 4     | Elemental Bolt (3 pts), Blink Step (4 pts) | 10 +4 = 14   | 18 → 11    | 6           | 8            | Elemental Bolt (2), Blink Step (3) |
+| 5     | Second Wind (3 pts)                    | 14 → 11      | 11 +5 = 16 | 6           | 8            | Elemental Bolt (1), Blink Step (2) |
+| 6     | Elemental Bolt (3 pts)                 | 11 +4 = 15   | 16 → 13    | 6           | 8            | Blink Step (1), Elemental Bolt (2) |
+
+# Combat Timing Tracker
+
+| Round | Actions Taken | Martial Pool | Magic Pool | Faith Pool | Stealth Pool | Cooldowns Active |
+|-------|---------------|--------------|------------|------------|--------------|------------------|
+| 1     | [Action(s)]   | [Start → End]| [Start → End]| [Start → End]| [Start → End]| [Ability (X rounds left)] |
+| 2     | [Action(s)]   | [Start → End]| [Start → End]| [Start → End]| [Start → End]| [Ability (X rounds left)] |
+| 3     | [Action(s)]   | [Start → End]| [Start → End]| [Start → End]| [Start → End]| [Ability (X rounds left)] |
+| 4     | [Action(s)]   | [Start → End]| [Start → End]| [Start → End]| [Start → End]| [Ability (X rounds left)] |
+| 5     | [Action(s)]   | [Start → End]| [Start → End]| [Start → End]| [Start → End]| [Ability (X rounds left)] |
+
 
