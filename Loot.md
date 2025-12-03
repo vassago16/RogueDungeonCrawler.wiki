@@ -49,3 +49,68 @@
 - **Special**
   - Keeper’s Relic (unlock ultimate ability once/day)
   - Dungeon Crown (quest item, triggers boss event)
+
+🎲 Random  Item Loot Table
+
+| Tier | Type    | D20 | Item Name             | Description                                                                 |
+|------|---------|-----|-----------------------|-----------------------------------------------------------------------------|
+| 1    | Ring    | 01  | Ring of the Shadow    | Stores 5 Stealth pool points; can be tapped once per encounter.             |
+| 1    | Amulet  | 02  | Amulet of Sparks      | +1 Magic pool regeneration per round.                                       |
+| 1    | Armor   | 03  | Leather of Silence    | +2 Stealth pool max; reduces noise checks DC by 2.                          |
+| 1    | Weapon  | 04  | Ember Dagger          | On hit, regain 1 Magic pool point.                                          |
+| 1    | Scroll  | 05  | Scroll of Minor Flame | Learn Firebolt (DC 12 INT check).                                           |
+| 1    | Ring    | 06  | Ring of Endurance     | +1 Martial pool regeneration per round.                                     |
+| 1    | Amulet  | 07  | Amulet of Clarity     | +2 Faith pool max.                                                          |
+| 1    | Armor   | 08  | Bronze Guard          | +2 HP; reduces Martial pool cost by 1 once per fight.                       |
+| 1    | Weapon  | 09  | Wand of Sparks        | +1 Magic pool regen if INT ≥ 15.                                            |
+| 1    | Scroll  | 10  | Scroll of Healing     | Learn Minor Heal (DC 12 WIS check).                                         |
+| 1    | Ring    | 11  | Ring of Focus         | +1 pool regen to chosen pool (declare at equip).                            |
+| 1    | Amulet  | 12  | Amulet of Echoes      | Store 3 Faith pool points; release as AoE heal.                             |
+| 1    | Armor   | 13  | Cloak of Shadows      | +1 Stealth pool regen per round.                                            |
+| 1    | Weapon  | 14  | Iron Staff            | +2 Magic pool max.                                                          |
+| 1    | Scroll  | 15  | Scroll of Frostbite   | Learn Frostbite (DC 12 INT check).                                          |
+| 1    | Ring    | 16  | Ring of Resolve       | +1 Faith pool regen per round.                                              |
+| 1    | Amulet  | 17  | Amulet of Vitality    | +2 CON while equipped.                                                      |
+| 1    | Armor   | 18  | Chain Vest            | +2 Martial pool max.                                                        |
+| 1    | Weapon  | 19  | Shadow Bow            | On crit, regain 2 Stealth pool points.                                      |
+| 1    | Scroll  | 20  | Scroll of Blink       | Learn Blink (DC 12 INT check).                                              |
+| 2    | Ring    | 01  | Ring of Arcana        | +2 Magic pool regen per round.                                              |
+| 2    | Amulet  | 02  | Amulet of Faithfire   | Store 10 Faith pool points; release as radiant burst.                       |
+| 2    | Armor   | 03  | Silver Guard          | +4 HP; Martial pool costs reduced by 1.                                     |
+| 2    | Weapon  | 04  | Flamebrand Sword      | On hit, regain 2 Magic pool points.                                         |
+| 2    | Scroll  | 05  | Scroll of Fireball    | Learn Fireball (DC 14 INT check).                                           |
+| 2    | Ring    | 06  | Ring of Shadows       | +2 Stealth pool regen per round.                                            |
+| 2    | Amulet  | 07  | Amulet of Serenity    | +3 Faith pool max.                                                          |
+| 2    | Armor   | 08  | Cloak of Phantoms     | +2 Stealth pool max; stealth checks auto succeed once per dungeon.          |
+| 2    | Weapon  | 09  | Arcane Staff          | +3 Magic pool max.                                                          |
+| 2    | Scroll  | 10  | Scroll of Greater Heal| Learn Heal (DC 14 WIS check).                                               |
+| 2    | Ring    | 11  | Ring of Balance       | +1 regen to all pools.                                                      |
+| 2    | Amulet  | 12  | Amulet of Echofire    | Store 5 Magic pool points; release as AoE damage.                           |
+| 2    | Armor   | 13  | Mithril Vest          | +4 Martial pool max.                                                        |
+| 2    | Weapon  | 14  | Frostblade            | On crit, regain 2 Magic pool points.                                        |
+| 2    | Scroll  | 15  | Scroll of Lightning   | Learn Lightning Bolt (DC 14 INT check).                                     |
+| 2    | Ring    | 16  | Ring of Devotion      | +2 Faith pool regen per round.                                              |
+| 2    | Amulet  | 17  | Amulet of Giants      | +2 STR while equipped.                                                      |
+| 2    | Armor   | 18  | Dragonhide Cloak      | +2 Stealth pool regen per round.                                            |
+| 2    | Weapon  | 19  | Shadowfang            | On hit, regain 2 Stealth pool points.                                       |
+| 2    | Scroll  | 20  | Scroll of Teleport    | Learn Teleport (DC 14 INT check).                                           |
+| 3    | Ring    | 01  | Ring of Eternity      | +3 Magic pool regen per round.                                              |
+| 3    | Amulet  | 02  | Amulet of Divinity    | Store 15 Faith pool points; release as divine nova.                         |
+| 3    | Armor   | 03  | Adamant Guard         | +8 HP; Martial pool costs reduced by 2.                                     |
+| 3    | Weapon  | 04  | Inferno Blade         | On hit, regain 3 Magic pool points.                                         |
+| 3    | Scroll  | 05  | Scroll of Meteor Storm| Learn Meteor Storm (DC 16 INT check).                                       |
+| 3    | Ring    | 06  | Ring of Nightfall     | +3 Stealth pool regen per round.                                            |
+| 3    | Amulet  | 07  | Amulet of Ascension   | +5 Faith pool max.                                                          |
+| 3    | Armor   | 08  | Cloak of Eternity     | +3 Stealth pool max; stealth checks auto succeed once per tier.             |
+| 3    | Weapon  | 09  | Staff of Infinity     | +5 Magic pool max.                                                          |
+| 3    | Scroll  | 10  | Scroll of Resurrection| Learn Resurrection (DC 16 WIS check).                                       |
+| 3    | Ring    | 11  | Ring of Harmony       | +2 regen to all pools.                                                      |
+| 3    | Amulet  | 12  | Amulet of Soulfire    | Store 10 Magic pool points; release as AoE damage.                          |
+| 3    | Armor   | 13  | Celestial Plate       | +6 Martial pool max.                                                        |
+| 3    | Weapon  | 14  | Frostmourne           | On crit, regain 3 Magic pool points.                                        |
+| 3    | Scroll  | 15  | Scroll of Chain Lightning | Learn Chain Lightning (DC 16 INT check).                                |
+| 3    | Ring    | 16  | Ring of Sanctity      | +3 Faith pool regen per round.                                              |
+| 3    | Amulet  | 17  | Amulet of Titans      | +4 STR while equipped.                                                      |
+| 3    | Armor   | 18  | Shadowweave Cloak     | +3 Stealth pool regen per round.                                            |
+| 3    | Weapon  | 19  | Bow of the Eclipse    | On hit, regain 3 Stealth pool points.                                       |
+| 3    | Scroll  | 20  | Scroll of Time Warp   | Learn Time Warp (DC 16 INT check).                                          |
