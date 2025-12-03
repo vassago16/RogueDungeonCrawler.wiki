@@ -50,6 +50,27 @@
   - Keeper’s Relic (unlock ultimate ability once/day)
   - Dungeon Crown (quest item, triggers boss event)
 
+
+# 🎲 Tier 2 Master Loot Table
+
+| Roll (d100) | Loot Item                     | Type        | Effect |
+|-------------|-------------------------------|-------------|--------|
+| 01–10       | Emberfang Greatblade          | Weapon      | 2d8 + STR, crit adds +1d8 fire |
+| 11–20       | Frostbite Spear               | Weapon      | 2d8 + DEX, crit slows target (-2 AC next round) |
+| 21–30       | Molten Aegis                  | Armor       | +2 AC, -2 fire damage per hit |
+| 31–40       | Frosthide Mantle              | Armor       | +2 AC, -2 cold damage per hit |
+| 41–50       | Phantom Draught               | Consumable  | Heal 1d6 HP, -1 initiative next round |
+| 51–60       | Ashen Draught                 | Consumable  | Heal 2d6 HP, +1 AC for 1 round, -1 Stealth next round |
+| 61–65       | Echo Shard                    | Curio       | +1 Martial Pool |
+| 66–70       | Soul Prism                    | Curio       | +1 Magic Pool |
+| 71–75       | Faithstone Relic              | Curio       | +1 Faith Pool |
+| 76–80       | Shadow Coin                   | Curio       | +1 Stealth Pool |
+| 81–85       | Ember Sigil                   | Rare Curio  | Passive: +1 fire damage on all melee attacks |
+| 86–90       | Shade Coin                    | Rare Curio  | Passive: +1 HP siphon on crit |
+| 91–95       | Fragment of the Eternal Forge | Legendary   | Used to craft Tier 3 weapon |
+| 96–100      | Fragment of the Frozen Heart  | Legendary   | Used to craft Tier 3 armor |
+
+
 🎲 Random  Item Loot Table
 
 | Tier | Type    | D20 | Item Name             | Description                                                                 |
