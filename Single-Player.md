@@ -1,15 +1,20 @@
-- On death in the dungeon:
-  → Player is pulled into the Shade Room for a duel against their shadow copy.
+- Dead Player:
+  • The actual character who just fell in the dungeon.
+  • Pulled into the Shade Room upon death.
+  • Fights at half HP/pools (weakened state).
 
-- If they **win** the Shade Room duel:
-  → They "rise from the dead."
-  → Respawn **exactly where they fell** (same room, same encounter).
-  → HP and Pools reset to half of max.
-  → **Unspent CP/XP is reclaimed** (not lost).
-  → Dungeon does NOT reset — the fight continues from that room.
-  → Bosses and enemies remain at their current HP/state.
+- Mortis (Player-Shade):
+  • The shadow entity born from the Dead Player’s stats, pools, and abilities.
+  • Always starts at full HP/pools.
+  • Represents the inevitability of death — the player must overcome it to rise again.
 
-- If they **lose** the Shade Room duel:
-  → Respawn at the **last checkpoint** (first room of the previous tier).
-  → **All CP/XP from that run is lost permanently.**
-  → Dungeon resets fully.
+- Duel Outcomes:
+  • Dead Player defeats Mortis → "Rise from the dead."
+    - Respawn exactly where they fell.
+    - HP/pools reset to half.
+    - Unspent CP/XP reclaimed.
+    - Dungeon state continues (boss/enemies keep current HP).
+  • Mortis defeats Dead Player → "Dragged into death."
+    - Respawn at the last checkpoint (first room of previous tier).
+    - All CP/XP from that run lost permanently.
+    - Dungeon resets fully.
