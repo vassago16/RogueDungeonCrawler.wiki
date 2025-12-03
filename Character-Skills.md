@@ -85,7 +85,7 @@
 4. Cataclysmic Mind – Req: INT ≥ 20 | +5 spell dmg.
 5. Keeper’s Wrath – Req: INT ≥ 20 | Unlock ultimate spell.
 
-#Faith Class Skills
+# Faith Class Skills
 ## Tier 1
 1. Healer’s Touch – Req: WIS ≥ 12 | +1 healing rolls.
 2. Divine Student – Req: WIS ≥ 10 | Unlock 1 extra Tier 1 faith ability.
@@ -121,7 +121,7 @@
 4. Eternal Blessing – Req: CHA ≥ 18 | Allies +3 dmg.
 5. Keeper’s Judgment – Req: WIS ≥ 20 | Unlock ultimate faith ability.
 
-#🕶️ Stealth Class
+# 🕶️ Stealth Class
 ## Tier 1
 1. Wall Climber – Req: DEX ≥ 12 | Climb walls without checks.
 2. Silent Step – Req: DEX ≥ 10 | Advantage on stealth rolls.
