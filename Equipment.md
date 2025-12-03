@@ -20,9 +20,11 @@
 | Chainmail         | +3       | Medium, disadvantage on stealth           | Martial Pool ≥ 8 |
 | Plate             | +4       | Heavy, high protection                    | Martial Pool ≥ 12 |
 | Robes             | +2       | Light, +1 spell rolls                     | Magic Pool ≥ 6 |
-| Sacred Vestments  | +1/+3       | Medium, +1 physical AC / +3 non‑physical resist                  | Faith Pool ≥ 8 |
-| Chain Sacred      | +3       | Medium, +1 physical AC / +3 non‑physical resist | Faith Pool ≥ 10, Tier ≥ 2 |
-| Plate Sacred      | +4       | Heavy, +1 physical AC / +3 non‑physical resist | Faith Pool ≥ 14, Tier ≥ 2 |
+| Sacred Vestments  | +1/+2       | Medium, +1 physical AC / +3 non‑physical resist                  | Faith Pool ≥ 8 |
+| Chain Sacred      | +2/+3       | Medium, +2 physical AC / +3 non‑physical resist | Faith Pool ≥ 10, Tier ≥ 2 |
+| Plate Sacred      | +4/+3       | Heavy, +1 physical AC / +3 non‑physical resist | Faith Pool ≥ 14, Tier ≥ 2 |
+
+# 🧪 Consumables (Potions, Bombs, Traps
 
 | Item Type | Name              | Effect                                | Notes |
 |-----------|-------------------|---------------------------------------|-------|
