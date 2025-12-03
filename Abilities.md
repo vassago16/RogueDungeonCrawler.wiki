@@ -18,7 +18,7 @@
 ## Tier 2 (Advanced) – Cost 3–4
 1. Power Strike (Active) – Cost: 3 Martial, Cooldown: 2 | 2d8 dmg
 2. Shield Bash (Active) – Cost: 3 Martial, Cooldown: 2 | 1d8 dmg + stun
-3. Second Wind (Active) – Cost: 3 Martial, Cooldown: 3 | Heal 2d6 HP
+3. Second Wind II (Active) – Cost: 3 Martial, Cooldown: 3 | Heal 2d6 HP
 4. Weapon Mastery (Passive) – Activate: 3 Martial, Maintain: 2/round, Cooldown: 3 | +2 dmg with chosen weapon
 5. Juggernaut (Passive) – Activate: 3 Martial, Maintain: 2/round, Cooldown: 3 | Resist knockback
 6. Cleave (Active) – Cost: 3 Martial, Cooldown: 2 | Hit 2 adjacent enemies
