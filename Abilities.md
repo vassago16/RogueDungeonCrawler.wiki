@@ -1,16 +1,16 @@
 
 # Common
 🌱  Vital Regeneration
-* • 	Trigger: End of your turn (like pool regen ticks).
-* • 	Effect: Heal CON modifier HP per round (minimum 1).
-* • 	Scaling:
-* • 	Tier 1: Base CON mod only.
-* • 	Tier 2+: Add +1 HP per Tier level (so Tier 2 = CON mod +1, Tier 3 = CON mod +2, etc.).
-* • 	Interaction:
-* • 	Stacks with consumables and Second Wind.
-* • 	Does not trigger if you are at 0 HP (you must be alive to benefit).
-* • 	Cannot exceed max HP.
-* • 	Balance Note: This is a slow sustain mechanic, not a burst heal. It keeps you alive across longer dungeon runs, but won’t replace tactical healing abilities.
+> * • 	Trigger: End of your turn (like pool regen ticks).
+> * • 	Effect: Heal CON modifier HP per round (minimum 1).
+> * • 	Scaling:
+> * • 	Tier 1: Base CON mod only.
+> * • 	Tier 2+: Add +1 HP per Tier level (so Tier 2 = CON mod +1, Tier 3 = CON mod +2, etc.).
+> * • 	Interaction:
+> * • 	Stacks with consumables and Second Wind.
+> * • 	Does not trigger if you are at 0 HP (you must be alive to benefit).
+> * • 	Cannot exceed max HP.
+> * • 	Balance Note: This is a slow sustain mechanic, not a burst heal. It keeps you alive across longer dungeon runs, but won’t replace tactical healing abilities.
 
 # ⚔️ Martial Path Abilities
 
