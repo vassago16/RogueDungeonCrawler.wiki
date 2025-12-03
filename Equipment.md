@@ -24,7 +24,8 @@
 | Chain Sacred      | +2/+3       | Medium, +2 physical AC / +3 non‑physical resist | Faith Pool ≥ 10, Tier ≥ 2 |
 | Plate Sacred      | +4/+3       | Heavy, +1 physical AC / +3 non‑physical resist | Faith Pool ≥ 14, Tier ≥ 2 |
 
-# 🧪 Consumables (Potions, Bombs, Traps
+
+🔮 Magic Items (Scrolls, Rings, Relics
 
 | Item Type | Name              | Effect                                | Notes |
 |-----------|-------------------|---------------------------------------|-------|
@@ -38,6 +39,8 @@
 | Amulet    | Amulet of Wisdom   | +2 healing rolls                      | Passive |
 | Tome      | Tome of Knowledge  | Unlock 1 random Tier 2 ability        | Consumed |
 | Orb       | Orb of Arcana      | +2 spell dmg, once/day                | Magic synergy |
+
+# 🧪 Consumables (Potions, Bombs, Traps)
 
 | Consumable | Effect                                | Notes |
 |------------|---------------------------------------|-------|
