@@ -10,8 +10,8 @@
 **Total CP earned in Tier 1: 5**
 
 ---
-	+5 base HP per Tier level‑up (a flat gain when advancing to Tier 2).
-	+CON modifier added to that gain (your CON is 14, modifier +2).
+	+5 base HP per Tier level‑up .
+	+CON modifier added to that gain.
 
 ## Tier 2: Adept (Levels 1–5)
 - **Level 1 (6 overall):** 1,500 XP — Unlock advanced active ability (+2 CP)
