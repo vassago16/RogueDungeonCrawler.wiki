@@ -12,7 +12,7 @@
 8. Weapon Focus (Passive) – Activate: 2 Martial, Maintain: 1/round, Cooldown: 2 | +1 attack rolls
 9. Heavy Swing (Active) – Cost: 2 Martial, Cooldown: 1 | 1d8 dmg
 10. Battle Awareness (Passive) – Activate: 2 Martial, Maintain: 1/round, Cooldown: 2 | Advantage on initiative
-
+11. Battle Rhythm (Passive) -  Activate: 1  Martial, Maintain 0 until a miss or no attack, CD 1 Regain 1 Martial per round if you land a hit.
 ---
 
 ## Tier 2 (Advanced) – Cost 3–4
