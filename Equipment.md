@@ -25,7 +25,7 @@
 | Plate Sacred      | +4/+3       | Heavy, +1 physical AC / +3 non‑physical resist | Faith Pool ≥ 14, Tier ≥ 2 |
 
 
-🔮 Magic Items (Scrolls, Rings, Relics
+# 🔮 Magic Items (Scrolls, Rings, Relics)
 
 | Item Type | Name              | Effect                                | Notes |
 |-----------|-------------------|---------------------------------------|-------|
