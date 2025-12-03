@@ -45,5 +45,5 @@
 
 # ⚖️ CP Usage Guidelines
 - **Stats:** +1 CP = +1 to STR, DEX, CON, INT, WIS, CHA (cap at 20).  
-- **Pools:** +1 CP = +1 to Martial, Magic, Faith, or Stealth pool.  
+
 - **Specialization:** Spend CP to unlock class‑specific perks (e.g., Martial “Weapon Mastery,” Magic “Arcane Efficiency,” Faith “Divine Favor,” Stealth “Shadow Step”).  
