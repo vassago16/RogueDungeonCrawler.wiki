@@ -1,27 +1,25 @@
 # Character Creation Steps
 ## Character Creation Rules
 
-- **Starting CP:** 75 Character Points (CP).
+- **Starting CP:** 75 CP
 - **Stats:**
-  - Begin at 0.
-  - Minimum stat: 8
-  - Maximum stat: 18
+  - Begin at 0
+  - Minimum: 8
+  - Maximum: 18
   - Cost: 1 CP = +1 stat point
-- **Pools:**
-  - Martial, Magic, Faith, Stealth pools start at 0.
-  - Cost: 1 CP = +1 pool point
 - **Abilities:**
-  - Must be purchased with CP equal to their activation cost (1–5 CP).
-  - No free abilities at creation.
+  - Purchase cost = activation cost (1–5 CP)
+  - No free abilities at creation
 - **Banking CP:**
-  - Players may save CP for later tiers.
-  - Risk: Unspent CP are lost if the player dies and fails in the Shade Room.
+  - You may bank CP; unspent CP are lost if you die and fail in the Shade Room
 - **Hit Points (HP):**
-  - HP = CON score + tier bonuses (+2 per tier at Lv 5, 10, 15).
-  - Example: CON 14 at Lv 15 → 14 + 6 = 20 HP.
-- **Shade Room Respawn:**
-  - On victory: Respawn in boss room at half HP and half pools.
-  - On defeat: Lose all unspent CP/XP and return to the last tier checkpoint (all monsters respawn).
+  - HP = CON + tier bonuses (+2 at Lv 5, +2 at Lv 10, +2 at Lv 15)
+- **Pools (derived, not purchased):**
+  - Martial = STR ÷ 2
+  - Magic = INT ÷ 2
+  - Faith = WIS ÷ 2
+  - Stealth = DEX ÷ 2
+  - (Always round down; minimum pool = 1)
 
 ## Step 1: 
 - Distribute points across six core stats: YOU MAY SAVE CP Starting pool 75
