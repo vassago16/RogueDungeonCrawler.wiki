@@ -53,7 +53,7 @@
   - Cost: 1 CP = +1 stat point
 - **Pools:**
   - Martial, Magic, Faith, Stealth pools start at 0.
-  - Cost: 1 CP = +1 pool point
+ 
 - **Abilities:**
   - Must be purchased with CP equal to their activation cost (1–5 CP).
   - No free abilities at creation.
