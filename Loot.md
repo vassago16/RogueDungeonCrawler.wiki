@@ -71,6 +71,25 @@
 | 96–100      | Fragment of the Frozen Heart  | Legendary   | Used to craft Tier 3 armor |
 
 
+# 🎲 Tier 3 Master Loot Table
+
+| Roll (d100) | Loot Item                        | Type        | Effect |
+|-------------|----------------------------------|-------------|--------|
+| 01–10       | Infernal Warblade                | Weapon      | 3d8 + STR, crit adds +2d8 fire |
+| 11–20       | Stormpiercer Lance               | Weapon      | 3d8 + DEX, crit stuns target (skip next action) |
+| 21–30       | Dragonhide Bulwark               | Armor       | +3 AC, -3 fire damage per hit |
+| 31–40       | Glacial Bastion                  | Armor       | +3 AC, -3 cold damage per hit |
+| 41–50       | Elixir of Phoenix Flame          | Consumable  | Heal 3d6 HP, revive at 1 HP if KO’d this round |
+| 51–60       | Draught of Eternal Night         | Consumable  | Heal 2d6 HP, gain +2 Stealth for 2 rounds, -1 Faith next round |
+| 61–65       | Martial Core Shard               | Curio       | +2 Martial Pool |
+| 66–70       | Arcane Nexus Crystal             | Curio       | +2 Magic Pool |
+| 71–75       | Divine Ember Relic               | Curio       | +2 Faith Pool |
+| 76–80       | Shadowveil Token                 | Curio       | +2 Stealth Pool |
+| 81–85       | Sigil of the Eternal Flame       | Rare Curio  | Passive: +2 fire damage on all melee attacks |
+| 86–90       | Coin of Endless Echoes           | Rare Curio  | Passive: siphon 2 HP on crit |
+| 91–95       | Fragment of the Worldforge       | Legendary   | Used to craft Tier 4 weapon |
+| 96–100      | Fragment of the Voidheart        | Legendary   | Used to craft Tier 4 armor |
+
 🎲 Random  Item Loot Table
 
 | Tier | Type    | D20 | Item Name             | Description                                                                 |
