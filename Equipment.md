@@ -7,8 +7,8 @@
 | Longsword     | 1d8         | Versatile (1h/2h)           | Martial Pool ≥ 6 |
 | Greatsword    | 2d6         | Heavy, two-handed           | Martial Pool ≥ 10, Tier ≥ 2 |
 | Spear         | 1d6         | Versatile, thrown (20 ft)   | Martial Pool ≥ 5 OR Faith Pool ≥ 5 |
-| Staff         | 1d6         | Magic focus, melee option   | Magic Pool ≥ 6 |
-| Wand          | 1d4         | Magic focus, ranged         | Magic Pool ≥ 5 |
+| Staff   10 Mana Storage      | 1d6         | Magic focus, melee option   | Magic Pool ≥ 6 |
+| Wand    5 Mana Storage      | 1d4         | Magic focus, ranged         | Magic Pool ≥ 5 |
 | Bow (Short)   | 1d6         | Ranged, light               | Stealth Pool ≥ 6 |
 | Bow (Long)    | 1d8         | Ranged, two-handed          | Stealth Pool ≥ 8, Tier ≥ 2 |
 | Crossbow      | 1d8–1d10    | Ranged, loading             | Martial OR Stealth Pool ≥ 8 |
