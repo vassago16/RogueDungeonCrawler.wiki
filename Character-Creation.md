@@ -22,8 +22,9 @@
 
 ## Step 4: Choose Abilities
 - Select starting abilities from each pool (1–2 per pool).
-- Passive abilities are always active.
+- Passive abilities may need to be turned on and maintained some are always active.
 - Active abilities require point expenditure and may be maintainable and have cooldowns.
+- Choose Reaction at level 3 and 6
 
 ## Step 5: Equipment
 - Choose starting gear:
