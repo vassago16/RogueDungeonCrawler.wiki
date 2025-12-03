@@ -22,6 +22,7 @@
 - **Shade Room Respawn:**
   - On victory: Respawn in boss room at half HP and half pools.
   - On defeat: Lose all unspent CP/XP and return to the last tier checkpoint (all monsters respawn).
+
 ## Step 1: 
 - Distribute points across six core stats: YOU MAY SAVE CP Starting pool 75
   - Strength (STR)
