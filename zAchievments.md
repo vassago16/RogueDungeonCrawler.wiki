@@ -53,8 +53,6 @@ They don’t replace core XP awards (rooms, bosses), but add flavor and pacing v
 
 # 🎲 GM Achievement Table (Soft XP)
 
-Roll a d20 when the party does something notable, creative, or ridiculous.  
-Award the listed XP bonus immediately.
 
 | d20 | Achievement Trigger | Bonus XP |
 |-----|---------------------|----------|
