@@ -106,9 +106,9 @@
 4. Divine Titan – Cost: 5 Faith, CD: 4 | Double healing output next round
 5. Eternal Blessing – Cost: 5 Faith, CD: 5 | Allies +5 attack/dmg for 1 round
 
-# 🕶️ Stealth Bonus Actions (Complete)
+# 🕶️ Stealth Bonus Actions 
 ## Tier 1
-1. Hide – Cost: 1 Stealth, CD: 0 | Gain advantage next attack
+1. Hide – Cost: 1 Stealth, CD: 1 | Gain advantage next attack
 2. Quick Climb – Cost: 2 Stealth, CD: 1 | Scale wall instantly
 3. Throw Sand – Cost: 1 Stealth, CD: 1 | Enemy disadvantage next roll
 4. Quick Step – Cost: 1 Stealth, CD: 0 | Move 10 ft without penalty
