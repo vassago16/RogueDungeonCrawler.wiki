@@ -1,4 +1,6 @@
-- Dead Player:
+# Solo Player Death
+
+# - Dead Player:
   • The actual character who just fell in the dungeon.
   • Pulled into the Shade Room upon death.
   • Fights at half HP/pools (weakened state).
