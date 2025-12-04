@@ -127,6 +127,35 @@ Essentials for creating a character and a compact, tabular view of starter abili
 
 ### Starter Abilities (CP costs converted to tables)
 
+### Character Progression
+
+The table below summarizes XP thresholds, unlocks, and Character Points (CP) awarded by tier and level.
+
+| Tier | Level (overall) | XP Threshold | Unlock / Notes | CP Earned |
+|---:|---:|---:|---|---:|
+| Tier 1 — Novice | L1 (1) | 0 XP | Character creation, starter abilities, basic gear | 0 |
+| Tier 1 — Novice | L2 (2) | 100 XP | Unlock 1 new active ability | 1 |
+| Tier 1 — Novice | L3 (3) | 250 XP | Unlock 1 reaction ability, minor loot upgrade | 1 |
+| Tier 1 — Novice | L4 (4) | 500 XP | Unlock 1 bonus action, pool increase (+2) | 1 |
+| Tier 1 — Novice | L5 (5) | 1,000 XP | Tier 1 capstone ability, access to Tier 2 loot | 2 |
+| **Tier 1 Total** | — | — | — | **5** |
+| Tier 2 — Adept | L1 (6) | 1,500 XP | Unlock advanced active ability | 2 |
+| Tier 2 — Adept | L2 (7) | 2,250 XP | Unlock advanced reaction, pool increase (+3) | 1 |
+| Tier 2 — Adept | L3 (8) | 3,250 XP | Unlock advanced bonus action, mid‑tier loot | 1 |
+| Tier 2 — Adept | L4 (9) | 4,500 XP | Passive ability unlock, pool increase (+4) | 1 |
+| Tier 2 — Adept | L5 (10) | 6,000 XP | Tier 2 capstone ability, access to Tier 3 loot | 2 |
+| **Tier 2 Total** | — | — | — | **7** |
+| Tier 3 — Master | L1 (11) | 8,000 XP | Unlock ultimate active ability | 2 |
+| Tier 3 — Master | L2 (12) | 10,500 XP | Unlock ultimate reaction, pool increase (+5) | 1 |
+| Tier 3 — Master | L3 (13) | 13,500 XP | Unlock ultimate bonus action, legendary loot | 1 |
+| Tier 3 — Master | L4 (14) | 17,000 XP | Passive mastery unlock, pool increase (+6) | 1 |
+| Tier 3 — Master | L5 (15) | 21,000 XP | Tier 3 capstone ability, end‑game raid access | 3 |
+| **Tier 3 Total** | — | — | — | **8** |
+
+| **Grand Total (Level 15)** | — | — | — | **20 CP** |
+
+Notes: +5 base HP per Tier level‑up (add CON modifier to the gain). Use CP to raise stats or unlock path‑specific perks.
+
 #### Martial Path (starter options)
 
 | Ability | Cost (CP) | Boost | Cooldown | Effect |
