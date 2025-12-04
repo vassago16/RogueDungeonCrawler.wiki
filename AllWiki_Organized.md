@@ -168,23 +168,23 @@ Notes: +5 base HP per Tier level‑up (add CON modifier to the gain). Use CP to 
 
 #### Magic Path (starter options)
 
-| Ability | Cost (CP) | Boost | Cooldown | Effect |
-|---|---:|:--:|---:|---|
-| Magic Missile | 1 CP | N | 1 round | Auto-hit 1d4 damage (1 missile per 2 levels) |
-| Fireball | 2 CP | Y | 2 rounds | AoE 2d6 damage + X times boost |
-| Arcane Shield | 2 CP | N | 2 rounds | Reduce damage by half for 1 round |
-| Teleport | 3 CP | N | 3 rounds | Move anywhere in room |
-| Meteor Storm | 5 CP | N | 5 rounds | Once/day 6d6 AoE |
+| Ability | Cost (CP) | Boost | Cooldown | Effect | Resolution |
+|---|---:|:--:|---:|---:|---|
+| Magic Missile | 1 CP | N | 1 round | Auto-hit 1d4 damage (1 missile per 2 levels) | Auto-hit (no roll) |
+| Fireball | 2 CP | Y | 2 rounds | AoE 2d6 damage + X times boost | Save-based (targets Reflex vs Spell DC) |
+| Arcane Shield | 2 CP | N | 2 rounds | Reduce damage by half for 1 round | Utility (defense, no roll) |
+| Teleport | 3 CP | N | 3 rounds | Move anywhere in room | Utility (movement, no roll) |
+| Meteor Storm | 5 CP | N | 5 rounds | Once/day 6d6 AoE | Save-based (targets Reflex vs Spell DC) |
 
 #### Faith Path (starter options)
 
-| Ability | Cost (CP) | Boost | Cooldown | Effect |
-|---|---:|:--:|---:|---|
-| Heal | 1 CP | N | 1 round | Restore 1d6 HP |
-| Bless | 2 CP | N | 2 rounds | Ally gains +2 to rolls for 1 round |
-| Revive | 3 CP | N | 3 rounds | Bring ally back at 1 HP |
-| Divine Smite | 3 CP | N | 3 rounds | +2d6 radiant damage |
-| Miracle | 5 CP | N | 5 rounds | Once/day negate death (self or ally) |
+| Ability | Cost (CP) | Boost | Cooldown | Effect | Resolution |
+|---|---:|:--:|---:|---:|---|
+| Heal | 1 CP | N | 1 round | Restore 1d6 HP | Auto-hit (ally, no roll) |
+| Bless | 2 CP | N | 2 rounds | Ally gains +2 to rolls for 1 round | Utility (buff, no roll) |
+| Revive | 3 CP | N | 3 rounds | Bring ally back at 1 HP | Utility (special effect, no roll) |
+| Divine Smite | 3 CP | N | 3 rounds | +2d6 radiant damage | Attack-roll (1d20 + WIS vs AC) |
+| Miracle | 5 CP | N | 5 rounds | Once/day negate death (self or ally) | Passive/Utility (triggered effect, no roll) |
 
 #### Stealth Path (starter options)
 
@@ -362,75 +362,75 @@ Below are the tiered abilities converted from numbered lists into tables for eve
 
 #### Tier 1 (Basic)
 
-| Ability | Type | Cost | Boost | Cooldown | Effect |
-|---|---|---:|:--:|---:|---|
-| Arcane Bolt | Active | 1 Magic | N | CD 0 | 1d6 damage |
-| Minor Illusion | Active | 2 Magic | N | CD 1 | Enemy disadvantage next roll |
-| Mana Focus | Passive | Activate 2 Magic | N | Maintain 1/round, CD 2 | +1 pool regen |
-| Frost Spark | Active | 2 Magic | N | CD 1 | 1d4 cold + Slow |
-| Arcane Insight | Passive | Activate 2 Magic | N | Maintain 1/round, CD 2 | +1 spell attack |
-| Flame Touch | Active | 2 Magic | N | CD 1 | 1d6 fire damage |
-| Spell Shield | Passive | Activate 2 Magic | N | Maintain 1/round, CD 2 | +1 AC vs spells |
-| Shock Jolt | Active | 2 Magic | N | CD 1 | 1d6 lightning damage |
-| Mage Armor | Active | 2 Magic | N | CD 2 | +2 AC for 1 round |
-| Arcane Awareness | Passive | Activate 2 Magic | N | Maintain 1/round, CD 2 | Advantage on perception |
+| Ability | Type | Cost | Boost | Cooldown | Effect | Resolution |
+|---|---|---:|:--:|---:|---:|---|
+| Arcane Bolt | Active | 1 Magic | N | CD 0 | 1d6 damage |  |
+| Minor Illusion | Active | 2 Magic | N | CD 1 | Enemy disadvantage next roll |  |
+| Mana Focus | Passive | Activate 2 Magic | N | Maintain 1/round, CD 2 | +1 pool regen |  |
+| Frost Spark | Active | 2 Magic | N | CD 1 | 1d4 cold + Slow |  |
+| Arcane Insight | Passive | Activate 2 Magic | N | Maintain 1/round, CD 2 | +1 spell attack |  |
+| Flame Touch | Active | 2 Magic | N | CD 1 | 1d6 fire damage |  |
+| Spell Shield | Passive | Activate 2 Magic | N | Maintain 1/round, CD 2 | +1 AC vs spells |  |
+| Shock Jolt | Active | 2 Magic | N | CD 1 | 1d6 lightning damage |  |
+| Mage Armor | Active | 2 Magic | N | CD 2 | +2 AC for 1 round |  |
+| Arcane Awareness | Passive | Activate 2 Magic | N | Maintain 1/round, CD 2 | Advantage on perception |  |
 
 #### Tier 2 (Advanced)
 
-| Ability | Type | Cost | Boost | Cooldown | Effect |
-|---|---|---:|:--:|---:|---|
-| Flame Wave | Active | 3 Magic | N | CD 2 | 2d6 fire AoE |
-| Arcane Shield | Active | 2 CP | N | 2 rounds | Reduce damage by half for 1 round |
-| Frost Shard | Active | 3 Magic | N | CD 2 | 1d8 cold + Slow |
-| Lightning Arc | Active | 3 Magic | N | CD 2 | 2d6 lightning damage |
-| Mana Efficiency | Passive | Activate 3 Magic | N | Maintain 2/round, CD 3 | -1 cost to spells |
-| Arcane Precision | Passive | Activate 3 Magic | N | Maintain 2/round, CD 3 | +2 spell damage |
-| Fireball | Active | 2 CP | Y | 2 rounds | AoE 2d6 damage + X times boost |
-| Counterspell | Active | 3 Magic | N | CD 2 | Cancel enemy spell |
-| Arcane Recovery | Passive | Activate 3 Magic | N | Maintain 2/round, CD 3 | +1 pool regen per round |
-| Magic Missile | Active | 1 CP | N | 1 round | Auto-hit 1d4 damage (1 missile per 2 levels) |
+| Ability | Type | Cost | Boost | Cooldown | Effect | Resolution |
+|---|---|---:|:--:|---:|---:|---|
+| Flame Wave | Active | 3 Magic | N | CD 2 | 2d6 fire AoE |  |
+| Arcane Shield | Active | 2 CP | N | 2 rounds | Reduce damage by half for 1 round | Utility (defense, no roll) |
+| Frost Shard | Active | 3 Magic | N | CD 2 | 1d8 cold + Slow |  |
+| Lightning Arc | Active | 3 Magic | N | CD 2 | 2d6 lightning damage |  |
+| Mana Efficiency | Passive | Activate 3 Magic | N | Maintain 2/round, CD 3 | -1 cost to spells |  |
+| Arcane Precision | Passive | Activate 3 Magic | N | Maintain 2/round, CD 3 | +2 spell damage |  |
+| Fireball | Active | 2 CP | Y | 2 rounds | AoE 2d6 damage + X times boost | Save-based (targets Reflex vs Spell DC) |
+| Counterspell | Active | 3 Magic | N | CD 2 | Cancel enemy spell |  |
+| Arcane Recovery | Passive | Activate 3 Magic | N | Maintain 2/round, CD 3 | +1 pool regen per round |  |
+| Magic Missile | Active | 1 CP | N | 1 round | Auto-hit 1d4 damage (1 missile per 2 levels) | Auto-hit (no roll) |
 
 #### Tier 3 (Elite)
 
-| Ability | Type | Cost | Boost | Cooldown | Effect |
-|---|---|---:|:--:|---:|---|
-| Meteor Strike | Active | 6 Magic | N | CD 3 | 3d10 fire AoE |
-| Chain Lightning | Active | 5 Magic | N | CD 3 | 2d10 damage, jumps 3 targets |
-| Arcane Surge | Active | 5 Magic | N | CD 3 | Restore 1d6 pool points |
-| Spell Mastery | Passive | Activate 5 Magic | N | Maintain 3/round, CD 4 | +3 spell damage |
-| Arcane Barrier | Active | 5 Magic | N | CD 3 | Allies +2 AC |
-| Frost Nova | Active | 5 Magic | N | CD 3 | AoE 2d6 cold + Slow |
-| Arcane Vision | Passive | Activate 5 Magic | N | Maintain 3/round, CD 4 | Detect hidden enemies |
-| Lightning Spear | Active | 6 Magic | N | CD 3 | 2d10 damage, pierces 2 targets |
-| Mana Overload | Passive | Activate 5 Magic | N | Maintain 3/round, CD 4 | +2 pool regen |
-| Arcane Blast | Active | 5 Magic | N | CD 2 | 3d8 damage |
+| Ability | Type | Cost | Boost | Cooldown | Effect | Resolution |
+|---|---|---:|:--:|---:|---:|---|
+| Meteor Strike | Active | 6 Magic | N | CD 3 | 3d10 fire AoE | Save-based (targets Reflex vs Spell DC) |
+| Chain Lightning | Active | 5 Magic | N | CD 3 | 2d10 damage, jumps 3 targets |  |
+| Arcane Surge | Active | 5 Magic | N | CD 3 | Restore 1d6 pool points |  |
+| Spell Mastery | Passive | Activate 5 Magic | N | Maintain 3/round, CD 4 | +3 spell damage |  |
+| Arcane Barrier | Active | 5 Magic | N | CD 3 | Allies +2 AC |  |
+| Frost Nova | Active | 5 Magic | N | CD 3 | AoE 2d6 cold + Slow |  |
+| Arcane Vision | Passive | Activate 5 Magic | N | Maintain 3/round, CD 4 | Detect hidden enemies |  |
+| Lightning Spear | Active | 6 Magic | N | CD 3 | 2d10 damage, pierces 2 targets |  |
+| Mana Overload | Passive | Activate 5 Magic | N | Maintain 3/round, CD 4 | +2 pool regen |  |
+| Arcane Blast | Active | 5 Magic | N | CD 2 | 3d8 damage |  |
 
 #### Tier 4 (Legendary)
 
-| Ability | Type | Cost | Boost | Cooldown | Effect |
-|---|---|---:|:--:|---:|---|
-| Inferno Blast | Active | 7 Magic | N | CD 4 | 4d10 fire AoE |
-| Time Stop | Active | 8 Magic | N | CD 5 | Take 2 turns in a row |
-| Arcane Nova | Active | 7 Magic | N | CD 4 | 4d10 damage, restore 2 pool points |
-| Spell Grandmaster | Passive | Activate 7 Magic | N | Maintain 4/round, CD 5 | +4 spell damage |
-| Arcane Ward | Active | 7 Magic | N | CD 4 | Allies immune to magic damage for 1 round |
-| Blizzard | Active | 8 Magic | N | CD 4 | 3d10 cold AoE |
-| Arcane Echo | Passive | Activate 7 Magic | N | Maintain 4/round, CD 5 | Repeat spell damage once/round |
-| Lightning Storm | Active | 8 Magic | N | CD 4 | 4d8 lightning AoE |
-| Mana Infusion | Passive | Activate 7 Magic | N | Maintain 4/round, CD 5 | +3 pool regen |
-| Arcane Domination | Passive | Activate 8 Magic | N | Maintain 4/round, CD 5 | +2 spell attack rolls |
+| Ability | Type | Cost | Boost | Cooldown | Effect | Resolution |
+|---|---|---:|:--:|---:|---:|---|
+| Inferno Blast | Active | 7 Magic | N | CD 4 | 4d10 fire AoE |  |
+| Time Stop | Active | 8 Magic | N | CD 5 | Take 2 turns in a row |  |
+| Arcane Nova | Active | 7 Magic | N | CD 4 | 4d10 damage, restore 2 pool points |  |
+| Spell Grandmaster | Passive | Activate 7 Magic | N | Maintain 4/round, CD 5 | +4 spell damage |  |
+| Arcane Ward | Active | 7 Magic | N | CD 4 | Allies immune to magic damage for 1 round |  |
+| Blizzard | Active | 8 Magic | N | CD 4 | 3d10 cold AoE |  |
+| Arcane Echo | Passive | Activate 7 Magic | N | Maintain 4/round, CD 5 | Repeat spell damage once/round |  |
+| Lightning Storm | Active | 8 Magic | N | CD 4 | 4d8 lightning AoE |  |
+| Mana Infusion | Passive | Activate 7 Magic | N | Maintain 4/round, CD 5 | +3 pool regen |  |
+| Arcane Domination | Passive | Activate 8 Magic | N | Maintain 4/round, CD 5 | +2 spell attack rolls |  |
 
 #### Tier 5 (Ultimate)
 
-| Ability | Type | Cost | Boost | Cooldown | Effect |
-|---|---|---:|:--:|---:|---|
-| Cataclysm | Active | 10 Magic | N | CD 5 | 5d12 AoE |
-| Arcane Ascension | Passive | Activate 9 Magic | N | Maintain 5/round, CD 6 | +5 spell damage |
-| Eternal Flame | Active | 9 Magic | N | CD 5 | 4d12 fire + Burn |
-| Arcane Overlord | Passive | Activate 9 Magic | N | Maintain 5/round, CD 6 | +4 spell attack rolls |
-| Void Rift | Active | 10 Magic | N | CD 5 | Teleport + 5d10 damage |
-| Arcane Mastery | Passive | Activate 9 Magic | N | Maintain 5/round, CD 6 | -2 cost to spells |
-| Reality Break | Active | 10 Magic | N | CD 5 | Enemy loses next turn |
-| Arcane Titan | Passive | Activate 10 Magic | N | Maintain 5/round, CD 6 | Double pool regen |
-| Keeper’s Wrath | Active | 10 Magic | N | CD 5 | 6d12 damage |
-| Spell Immortality | Passive | Activate 10 Magic | N | Maintain 5/round, CD 6 | Immune to spell damage |
+| Ability | Type | Cost | Boost | Cooldown | Effect | Resolution |
+|---|---|---:|:--:|---:|---:|---|
+| Cataclysm | Active | 10 Magic | N | CD 5 | 5d12 AoE |  |
+| Arcane Ascension | Passive | Activate 9 Magic | N | Maintain 5/round, CD 6 | +5 spell damage |  |
+| Eternal Flame | Active | 9 Magic | N | CD 5 | 4d12 fire + Burn |  |
+| Arcane Overlord | Passive | Activate 9 Magic | N | Maintain 5/round, CD 6 | +4 spell attack rolls |  |
+| Void Rift | Active | 10 Magic | N | CD 5 | Teleport + 5d10 damage |  |
+| Arcane Mastery | Passive | Activate 9 Magic | N | Maintain 5/round, CD 6 | -2 cost to spells |  |
+| Reality Break | Active | 10 Magic | N | CD 5 | Enemy loses next turn |  |
+| Arcane Titan | Passive | Activate 10 Magic | N | Maintain 5/round, CD 6 | Double pool regen |  |
+| Keeper’s Wrath | Active | 10 Magic | N | CD 5 | 6d12 damage |  |
+| Spell Immortality | Passive | Activate 10 Magic | N | Maintain 5/round, CD 6 | Immune to spell damage |  |
