@@ -127,6 +127,37 @@ Essentials for creating a character and a compact, tabular view of starter abili
 
 ### Starter Abilities (CP costs converted to tables)
 
+### Character Progression
+
+The table below summarizes XP thresholds, unlocks, and Character Points (CP) awarded by tier and level.
+
+| Tier | Level (overall) | XP Threshold | Unlock / Notes | CP Earned |
+|---:|---:|---:|---|---:|
+| Tier 1 — Novice | L1 (1) | 0 XP | Character creation, starter abilities, basic gear | 0 |
+| Tier 1 — Novice | L2 (2) | 100 XP | Unlock 1 new active ability | 1 |
+| Tier 1 — Novice | L3 (3) | 250 XP | Unlock 1 reaction ability, minor loot upgrade | 1 |
+| Tier 1 — Novice | L4 (4) | 500 XP | Unlock 1 bonus action, pool increase (+2) | 1 |
+| Tier 1 — Novice | L5 (5) | 1,000 XP | Tier 1 capstone ability, access to Tier 2 loot | 2 |
+| **Tier 1 Total** | — | — | — | **5** |
+
+| Tier 2 — Adept | L1 (6) | 1,500 XP | Unlock advanced active ability | 2 |
+| Tier 2 — Adept | L2 (7) | 2,250 XP | Unlock advanced reaction, pool increase (+3) | 1 |
+| Tier 2 — Adept | L3 (8) | 3,250 XP | Unlock advanced bonus action, mid‑tier loot | 1 |
+| Tier 2 — Adept | L4 (9) | 4,500 XP | Passive ability unlock, pool increase (+4) | 1 |
+| Tier 2 — Adept | L5 (10) | 6,000 XP | Tier 2 capstone ability, access to Tier 3 loot | 2 |
+| **Tier 2 Total** | — | — | — | **7** |
+
+| Tier 3 — Master | L1 (11) | 8,000 XP | Unlock ultimate active ability | 2 |
+| Tier 3 — Master | L2 (12) | 10,500 XP | Unlock ultimate reaction, pool increase (+5) | 1 |
+| Tier 3 — Master | L3 (13) | 13,500 XP | Unlock ultimate bonus action, legendary loot | 1 |
+| Tier 3 — Master | L4 (14) | 17,000 XP | Passive mastery unlock, pool increase (+6) | 1 |
+| Tier 3 — Master | L5 (15) | 21,000 XP | Tier 3 capstone ability, end‑game raid access | 3 |
+| **Tier 3 Total** | — | — | — | **8** |
+
+| **Grand Total (Level 15)** | — | — | — | **20 CP** |
+
+Notes: +5 base HP per Tier level‑up (add CON modifier to the gain). Use CP to raise stats or unlock path‑specific perks.
+
 #### Martial Path (starter options)
 
 | Ability | Cost (CP) | Boost | Cooldown | Effect |
@@ -216,9 +247,9 @@ The original wiki contains pre-made ability tables — these are retained below 
 
 | Ability | Cost (Martial Points) | Boost | Cooldown | Effect |
 |---|---:|:--:|---:|---|
-| Power Strike | 2 | N | 1 round | Double weapon damage on next attack |
+| Power Strike | 1 CP | N | 1 round | +2 damage once/turn |
 | Whirlwind Attack | 3 | N | 2 rounds | Strike all adjacent enemies |
-| Shield Bash | 2 | N | 1 round | Knock enemy prone, deal 1d6 damage |
+| Shield Bash | 2 CP | N | 2 rounds | Knock prone on hit |
 | Second Wind | 3 | N | 2 rounds | Heal 1d8 HP |
 | Juggernaut Charge | 4 | N | 3 rounds | Move + attack in one action, deal +1d8 damage |
 
@@ -226,9 +257,9 @@ The original wiki contains pre-made ability tables — these are retained below 
 
 | Ability | Cost (Magic Points) | Boost | Cooldown | Effect |
 |---|---:|:--:|---:|---|
-| Magic Missile | 2 | N | 1 round | Auto-hit, 1d4+Int damage (1 missile per 2 levels) |
+| Magic Missile | 1 CP | N | 1 round | Auto-hit 1d4 damage (1 missile per 2 levels) |
 | Elemental Bolt | 3 | N | 2 rounds | 1d8 damage + status (burn, slow, shock) |
-| Arcane Shield | 3 | N | 2 rounds | Temp HP = Int × 2 |
+| Arcane Shield | 2 CP | N | 2 rounds | Reduce damage by half for 1 round |
 | Blink Step | 4 | N | 3 rounds | Teleport 10 ft |
 | Mana Surge | 5 | N | 4 rounds | Restore 1d4 spent points in Magic pool |
 
@@ -256,152 +287,152 @@ Below are the tiered abilities converted from numbered lists into tables for eve
 
 #### Tier 1 (Basic)
 
-| Ability | Type | Cost | Cooldown | Effect |
-|---|---|---:|---:|---|
-| Quick Strike | Active | 1 Martial | 0 | 1d6 damage |
-| Guard Stance | Passive | Activate 2 Martial | Maintain 1/round, CD 2 | +2 AC |
-| Power Grip | Passive | Activate 2 Martial | Maintain 1/round, CD 2 | +1 weapon damage |
-| Trip Attack | Active | 2 Martial | CD 1 | Knock target prone |
-| Rally Cry | Active | 2 Martial | CD 2 | Allies +1 damage for 1 round |
-| Shield Tap | Active | 1 Martial | CD 1 | 1d4 damage, disadvantage next roll |
-| Endurance | Passive | Activate 2 Martial | Maintain 1/round, CD 3 | +2 HP per level |
-| Weapon Focus | Passive | Activate 2 Martial | Maintain 1/round, CD 2 | +1 attack rolls |
-| Heavy Swing | Active | 2 Martial | CD 1 | 1d8 damage |
-| Battle Awareness | Passive | Activate 2 Martial | Maintain 1/round, CD 2 | Advantage on initiative |
+| Ability | Type | Cost | Boost | Cooldown | Effect |
+|---|---|---:|:--:|---:|---|
+| Quick Strike | Active | 1 Martial | N | 0 | 1d4 damage |
+| Guard Stance | Passive | Activate 2 Martial | N | Maintain 1/round, CD 2 | +2 AC |
+| Power Grip | Passive | Activate 2 Martial | N | Maintain 1/round, CD 2 | +1 weapon damage |
+| Trip Attack | Active | 2 Martial | N | CD 1 | Knock target prone |
+| Rally Cry | Active | 2 Martial | N | CD 2 | Allies +1 damage for 1 round |
+| Shield Tap | Active | 1 Martial | N | CD 1 | 1d4 damage, disadvantage next roll |
+| Endurance | Passive | Activate 2 Martial | N | Maintain 1/round, CD 3 | +2 HP per level |
+| Weapon Focus | Passive | Activate 2 Martial | N | Maintain 1/round, CD 2 | +1 attack rolls |
+| Heavy Swing | Active | 2 Martial | N | CD 1 | 1d8 damage |
+| Battle Awareness | Passive | Activate 2 Martial | N | Maintain 1/round, CD 2 | Advantage on initiative |
 
 #### Tier 2 (Advanced)
 
-| Ability | Type | Cost | Cooldown | Effect |
-|---|---|---:|---:|---|
-| Power Strike | Active | 3 Martial | CD 2 | 2d8 damage |
-| Shield Bash | Active | 3 Martial | CD 2 | 1d8 damage + stun |
-| Second Wind II | Active | 3 Martial | CD 3 | Heal 2d6 HP |
-| Weapon Mastery | Passive | Activate 3 Martial | Maintain 2/round, CD 3 | +2 damage with chosen weapon |
-| Juggernaut | Passive | Activate 3 Martial | Maintain 2/round, CD 3 | Resist knockback |
-| Cleave | Active | 3 Martial | CD 2 | Hit 2 adjacent enemies |
-| Iron Will | Passive | Activate 3 Martial | Maintain 2/round, CD 3 | +2 saves vs fear |
-| Tactical Strike | Active | 3 Martial | CD 2 | Ally gains advantage |
-| Armor Training | Passive | Activate 3 Martial | Maintain 2/round, CD 3 | +2 AC in heavy armor |
-| Counterattack | Active | 3 Martial | CD 2 | Reaction: 1d6 damage |
+| Ability | Type | Cost | Boost | Cooldown | Effect |
+|---|---|---:|:--:|---:|---|
+| Power Strike | Active | 1 CP | N | 1 round | +2 damage once/turn |
+| Shield Bash | Active | 2 CP | N | 2 rounds | Knock prone on hit |
+| Second Wind II | Active | 3 Martial | N | CD 3 | Heal 2d6 HP |
+| Weapon Mastery | Passive | Activate 3 Martial | N | Maintain 2/round, CD 3 | +2 damage with chosen weapon |
+| Juggernaut | Passive | Activate 3 Martial | N | 5 rounds | Once/day ignore all damage for 1 round |
+| Cleave | Active | 3 Martial | N | CD 2 | Hit 2 adjacent enemies |
+| Iron Will | Passive | Activate 3 Martial | N | Maintain 2/round, CD 3 | +2 saves vs fear |
+| Tactical Strike | Active | 3 Martial | N | CD 2 | Ally gains advantage |
+| Armor Training | Passive | Activate 3 Martial | N | Maintain 2/round, CD 3 | +2 AC in heavy armor |
+| Counterattack | Active | 3 Martial | N | CD 2 | Reaction: 1d6 damage |
 
 #### Tier 3 (Elite)
 
-| Ability | Type | Cost | Cooldown | Effect |
-|---|---|---:|---:|---|
-| Whirlwind Attack | Active | 5 Martial | CD 3 | 2d10 AoE |
-| Juggernaut Charge | Active | 5 Martial | CD 3 | 2d8 + knockback |
-| Earthquake Slam | Active | 6 Martial | CD 4 | 2d12 + prone |
-| Weapon Specialist | Passive | Activate 5 Martial | Maintain 3/round, CD 4 | +3 damage |
-| Iron Defense | Active | 5 Martial | CD 3 | +4 AC for 2 rounds |
-| Battle Hardened | Passive | Activate 5 Martial | Maintain 3/round, CD 4 | +5 HP per level |
-| Tactical Mastery | Passive | Activate 5 Martial | Maintain 3/round, CD 4 | Allies +1 initiative |
-| Brutal Strike | Active | 5 Martial | CD 2 | 3d8 damage |
-| Shield Wall | Active | 6 Martial | CD 3 | Allies +2 AC |
-| Combat Reflexes | Passive | Activate 5 Martial | Maintain 3/round, CD 4 | +1 reaction per round |
+| Ability | Type | Cost | Boost | Cooldown | Effect |
+|---|---|---:|:--:|---:|---|
+| Whirlwind Attack | Active | 5 Martial | N | CD 3 | 2d10 AoE |
+| Juggernaut Charge | Active | 5 Martial | N | CD 3 | 2d8 + knockback |
+| Earthquake Slam | Active | 6 Martial | N | CD 4 | 2d12 + prone |
+| Weapon Specialist | Passive | Activate 5 Martial | N | Maintain 3/round, CD 4 | +3 damage |
+| Iron Defense | Active | 5 Martial | N | CD 3 | +4 AC for 2 rounds |
+| Battle Hardened | Passive | Activate 5 Martial | N | Maintain 3/round, CD 4 | +5 HP per level |
+| Tactical Mastery | Passive | Activate 5 Martial | N | Maintain 3/round, CD 4 | Allies +1 initiative |
+| Brutal Strike | Active | 5 Martial | N | CD 2 | 3d8 damage |
+| Shield Wall | Active | 6 Martial | N | CD 3 | Allies +2 AC |
+| Combat Reflexes | Passive | Activate 5 Martial | N | Maintain 3/round, CD 4 | +1 reaction per round |
 
 #### Tier 4 (Legendary)
 
-| Ability | Type | Cost | Cooldown | Effect |
-|---|---|---:|---:|---|
-| Dragon Strike | Active | 7 Martial | CD 4 | 3d12 damage |
-| Titan’s Grip | Passive | Activate 7 Martial | Maintain 4/round, CD 5 | Double weapon damage for 2 rounds |
-| Colossus Form | Active | 8 Martial | CD 5 | Double HP for 3 rounds |
-| War Cry | Active | 7 Martial | CD 4 | Enemies disadvantage for 2 rounds |
-| Weapon Grandmaster | Passive | Activate 7 Martial | Maintain 4/round, CD 5 | +4 damage |
-| Indomitable | Passive | Activate 7 Martial | Maintain 4/round, CD 5 | Immune to stun |
-| Crushing Blow | Active | 8 Martial | CD 4 | 4d10 damage |
-| Rallying Banner | Active | 7 Martial | CD 4 | Allies +2 damage, +2 AC |
-| Steel Skin | Passive | Activate 7 Martial | Maintain 4/round, CD 5 | Resistance to non-magical damage |
-| Executioner’s Strike | Active | 8 Martial | CD 4 | 5d8 damage |
+| Ability | Type | Cost | Boost | Cooldown | Effect |
+|---|---|---:|:--:|---:|---|
+| Dragon Strike | Active | 7 Martial | N | CD 4 | 3d12 damage |
+| Titan’s Grip | Passive | Activate 7 Martial | N | Maintain 4/round, CD 5 | Double weapon damage for 2 rounds |
+| Colossus Form | Active | 8 Martial | N | CD 5 | Double HP for 3 rounds |
+| War Cry | Active | 7 Martial | N | CD 4 | Enemies disadvantage for 2 rounds |
+| Weapon Grandmaster | Passive | Activate 7 Martial | N | Maintain 4/round, CD 5 | +4 damage |
+| Indomitable | Passive | Activate 7 Martial | N | Maintain 4/round, CD 5 | Immune to stun |
+| Crushing Blow | Active | 8 Martial | N | CD 4 | 4d10 damage |
+| Rallying Banner | Active | 7 Martial | N | CD 4 | Allies +2 damage, +2 AC |
+| Steel Skin | Passive | Activate 7 Martial | N | Maintain 4/round, CD 5 | Resistance to non-magical damage |
+| Executioner’s Strike | Active | 8 Martial | N | CD 4 | 5d8 damage |
 
 #### Tier 5 (Ultimate)
 
-| Ability | Type | Cost | Cooldown | Effect |
-|---|---|---:|---:|---|
-| Worldbreaker Slam | Active | 10 Martial | CD 5 | 5d12 damage, terrain destruction |
-| War God’s Aura | Passive | Activate 9 Martial | Maintain 5/round, CD 6 | Allies +3 damage |
-| Eternal Warrior | Passive | Activate 10 Martial | Maintain 5/round, CD 6 | Cannot drop below 1 HP once/day |
-| Colossus Smash | Active | 9 Martial | CD 5 | 6d10 damage |
-| Battle Lord | Passive | Activate 9 Martial | Maintain 5/round, CD 6 | Allies +2 initiative |
-| Weapon Legend | Passive | Activate 9 Martial | Maintain 5/round, CD 6 | +5 damage |
-| Final Stand | Active | 10 Martial | CD 5 | Double damage until end of combat |
-| Iron Titan | Passive | Activate 10 Martial | Maintain 5/round, CD 6 | +10 AC for 3 rounds once/day |
-| Blood Frenzy | Active | 9 Martial | CD 4 | Gain +2 damage per hit |
-| Keeper’s Judgment | Active | 10 Martial | CD 5 | 6d12 damage |
+| Ability | Type | Cost | Boost | Cooldown | Effect |
+|---|---|---:|:--:|---:|---|
+| Worldbreaker Slam | Active | 10 Martial | N | CD 5 | 5d12 damage, terrain destruction |
+| War God’s Aura | Passive | Activate 9 Martial | N | Maintain 5/round, CD 6 | Allies +3 damage |
+| Eternal Warrior | Passive | Activate 10 Martial | N | Maintain 5/round, CD 6 | Cannot drop below 1 HP once/day |
+| Colossus Smash | Active | 9 Martial | N | CD 5 | 6d10 damage |
+| Battle Lord | Passive | Activate 9 Martial | N | Maintain 5/round, CD 6 | Allies +2 initiative |
+| Weapon Legend | Passive | Activate 9 Martial | N | Maintain 5/round, CD 6 | +5 damage |
+| Final Stand | Active | 10 Martial | N | CD 5 | Double damage until end of combat |
+| Iron Titan | Passive | Activate 10 Martial | N | Maintain 5/round, CD 6 | +10 AC for 3 rounds once/day |
+| Blood Frenzy | Active | 9 Martial | N | CD 4 | Gain +2 damage per hit |
+| Keeper’s Judgment | Active | 10 Martial | N | CD 5 | 6d12 damage |
 
 ### 🔮 Magic Path — Tiers 1–5
 
 #### Tier 1 (Basic)
 
-| Ability | Type | Cost | Cooldown | Effect |
-|---|---|---:|---:|---|
-| Arcane Bolt | Active | 1 Magic | CD 0 | 1d6 damage |
-| Minor Illusion | Active | 2 Magic | CD 1 | Enemy disadvantage next roll |
-| Mana Focus | Passive | Activate 2 Magic | Maintain 1/round, CD 2 | +1 pool regen |
-| Frost Spark | Active | 2 Magic | CD 1 | 1d4 cold + Slow |
-| Arcane Insight | Passive | Activate 2 Magic | Maintain 1/round, CD 2 | +1 spell attack |
-| Flame Touch | Active | 2 Magic | CD 1 | 1d6 fire damage |
-| Spell Shield | Passive | Activate 2 Magic | Maintain 1/round, CD 2 | +1 AC vs spells |
-| Shock Jolt | Active | 2 Magic | CD 1 | 1d6 lightning damage |
-| Mage Armor | Active | 2 Magic | CD 2 | +2 AC for 1 round |
-| Arcane Awareness | Passive | Activate 2 Magic | Maintain 1/round, CD 2 | Advantage on perception |
+| Ability | Type | Cost | Boost | Cooldown | Effect |
+|---|---|---:|:--:|---:|---|
+| Arcane Bolt | Active | 1 Magic | N | CD 0 | 1d6 damage |
+| Minor Illusion | Active | 2 Magic | N | CD 1 | Enemy disadvantage next roll |
+| Mana Focus | Passive | Activate 2 Magic | N | Maintain 1/round, CD 2 | +1 pool regen |
+| Frost Spark | Active | 2 Magic | N | CD 1 | 1d4 cold + Slow |
+| Arcane Insight | Passive | Activate 2 Magic | N | Maintain 1/round, CD 2 | +1 spell attack |
+| Flame Touch | Active | 2 Magic | N | CD 1 | 1d6 fire damage |
+| Spell Shield | Passive | Activate 2 Magic | N | Maintain 1/round, CD 2 | +1 AC vs spells |
+| Shock Jolt | Active | 2 Magic | N | CD 1 | 1d6 lightning damage |
+| Mage Armor | Active | 2 Magic | N | CD 2 | +2 AC for 1 round |
+| Arcane Awareness | Passive | Activate 2 Magic | N | Maintain 1/round, CD 2 | Advantage on perception |
 
 #### Tier 2 (Advanced)
 
-| Ability | Type | Cost | Cooldown | Effect |
-|---|---|---:|---:|---|
-| Flame Wave | Active | 3 Magic | CD 2 | 2d6 fire AoE |
-| Arcane Shield | Active | 3 Magic | CD 2 | Temp HP = INT × 2 |
-| Frost Shard | Active | 3 Magic | CD 2 | 1d8 cold + Slow |
-| Lightning Arc | Active | 3 Magic | CD 2 | 2d6 lightning damage |
-| Mana Efficiency | Passive | Activate 3 Magic | Maintain 2/round, CD 3 | -1 cost to spells |
-| Arcane Precision | Passive | Activate 3 Magic | Maintain 2/round, CD 3 | +2 spell damage |
-| Fireball | Active | 4 Magic | CD 3 | 3d6 fire AoE |
-| Counterspell | Active | 3 Magic | CD 2 | Cancel enemy spell |
-| Arcane Recovery | Passive | Activate 3 Magic | Maintain 2/round, CD 3 | +1 pool regen per round |
-| Magic Missile | Active | 3 Magic | CD 1 | 3 × 1d4 damage (1 missile per 2 levels) |
+| Ability | Type | Cost | Boost | Cooldown | Effect |
+|---|---|---:|:--:|---:|---|
+| Flame Wave | Active | 3 Magic | N | CD 2 | 2d6 fire AoE |
+| Arcane Shield | Active | 2 CP | N | 2 rounds | Reduce damage by half for 1 round |
+| Frost Shard | Active | 3 Magic | N | CD 2 | 1d8 cold + Slow |
+| Lightning Arc | Active | 3 Magic | N | CD 2 | 2d6 lightning damage |
+| Mana Efficiency | Passive | Activate 3 Magic | N | Maintain 2/round, CD 3 | -1 cost to spells |
+| Arcane Precision | Passive | Activate 3 Magic | N | Maintain 2/round, CD 3 | +2 spell damage |
+| Fireball | Active | 2 CP | Y | 2 rounds | AoE 2d6 damage + X times boost |
+| Counterspell | Active | 3 Magic | N | CD 2 | Cancel enemy spell |
+| Arcane Recovery | Passive | Activate 3 Magic | N | Maintain 2/round, CD 3 | +1 pool regen per round |
+| Magic Missile | Active | 1 CP | N | 1 round | Auto-hit 1d4 damage (1 missile per 2 levels) |
 
 #### Tier 3 (Elite)
 
-| Ability | Type | Cost | Cooldown | Effect |
-|---|---|---:|---:|---|
-| Meteor Strike | Active | 6 Magic | CD 3 | 3d10 fire AoE |
-| Chain Lightning | Active | 5 Magic | CD 3 | 2d10 damage, jumps 3 targets |
-| Arcane Surge | Active | 5 Magic | CD 3 | Restore 1d6 pool points |
-| Spell Mastery | Passive | Activate 5 Magic | Maintain 3/round, CD 4 | +3 spell damage |
-| Arcane Barrier | Active | 5 Magic | CD 3 | Allies +2 AC |
-| Frost Nova | Active | 5 Magic | CD 3 | AoE 2d6 cold + Slow |
-| Arcane Vision | Passive | Activate 5 Magic | Maintain 3/round, CD 4 | Detect hidden enemies |
-| Lightning Spear | Active | 6 Magic | CD 3 | 2d10 damage, pierces 2 targets |
-| Mana Overload | Passive | Activate 5 Magic | Maintain 3/round, CD 4 | +2 pool regen |
-| Arcane Blast | Active | 5 Magic | CD 2 | 3d8 damage |
+| Ability | Type | Cost | Boost | Cooldown | Effect |
+|---|---|---:|:--:|---:|---|
+| Meteor Strike | Active | 6 Magic | N | CD 3 | 3d10 fire AoE |
+| Chain Lightning | Active | 5 Magic | N | CD 3 | 2d10 damage, jumps 3 targets |
+| Arcane Surge | Active | 5 Magic | N | CD 3 | Restore 1d6 pool points |
+| Spell Mastery | Passive | Activate 5 Magic | N | Maintain 3/round, CD 4 | +3 spell damage |
+| Arcane Barrier | Active | 5 Magic | N | CD 3 | Allies +2 AC |
+| Frost Nova | Active | 5 Magic | N | CD 3 | AoE 2d6 cold + Slow |
+| Arcane Vision | Passive | Activate 5 Magic | N | Maintain 3/round, CD 4 | Detect hidden enemies |
+| Lightning Spear | Active | 6 Magic | N | CD 3 | 2d10 damage, pierces 2 targets |
+| Mana Overload | Passive | Activate 5 Magic | N | Maintain 3/round, CD 4 | +2 pool regen |
+| Arcane Blast | Active | 5 Magic | N | CD 2 | 3d8 damage |
 
 #### Tier 4 (Legendary)
 
-| Ability | Type | Cost | Cooldown | Effect |
-|---|---|---:|---:|---|
-| Inferno Blast | Active | 7 Magic | CD 4 | 4d10 fire AoE |
-| Time Stop | Active | 8 Magic | CD 5 | Take 2 turns in a row |
-| Arcane Nova | Active | 7 Magic | CD 4 | 4d10 damage, restore 2 pool points |
-| Spell Grandmaster | Passive | Activate 7 Magic | Maintain 4/round, CD 5 | +4 spell damage |
-| Arcane Ward | Active | 7 Magic | CD 4 | Allies immune to magic damage for 1 round |
-| Blizzard | Active | 8 Magic | CD 4 | 3d10 cold AoE |
-| Arcane Echo | Passive | Activate 7 Magic | Maintain 4/round, CD 5 | Repeat spell damage once/round |
-| Lightning Storm | Active | 8 Magic | CD 4 | 4d8 lightning AoE |
-| Mana Infusion | Passive | Activate 7 Magic | Maintain 4/round, CD 5 | +3 pool regen |
-| Arcane Domination | Passive | Activate 8 Magic | Maintain 4/round, CD 5 | +2 spell attack rolls |
+| Ability | Type | Cost | Boost | Cooldown | Effect |
+|---|---|---:|:--:|---:|---|
+| Inferno Blast | Active | 7 Magic | N | CD 4 | 4d10 fire AoE |
+| Time Stop | Active | 8 Magic | N | CD 5 | Take 2 turns in a row |
+| Arcane Nova | Active | 7 Magic | N | CD 4 | 4d10 damage, restore 2 pool points |
+| Spell Grandmaster | Passive | Activate 7 Magic | N | Maintain 4/round, CD 5 | +4 spell damage |
+| Arcane Ward | Active | 7 Magic | N | CD 4 | Allies immune to magic damage for 1 round |
+| Blizzard | Active | 8 Magic | N | CD 4 | 3d10 cold AoE |
+| Arcane Echo | Passive | Activate 7 Magic | N | Maintain 4/round, CD 5 | Repeat spell damage once/round |
+| Lightning Storm | Active | 8 Magic | N | CD 4 | 4d8 lightning AoE |
+| Mana Infusion | Passive | Activate 7 Magic | N | Maintain 4/round, CD 5 | +3 pool regen |
+| Arcane Domination | Passive | Activate 8 Magic | N | Maintain 4/round, CD 5 | +2 spell attack rolls |
 
 #### Tier 5 (Ultimate)
 
-| Ability | Type | Cost | Cooldown | Effect |
-|---|---|---:|---:|---|
-| Cataclysm | Active | 10 Magic | CD 5 | 5d12 AoE |
-| Arcane Ascension | Passive | Activate 9 Magic | Maintain 5/round, CD 6 | +5 spell damage |
-| Eternal Flame | Active | 9 Magic | CD 5 | 4d12 fire + Burn |
-| Arcane Overlord | Passive | Activate 9 Magic | Maintain 5/round, CD 6 | +4 spell attack rolls |
-| Void Rift | Active | 10 Magic | CD 5 | Teleport + 5d10 damage |
-| Arcane Mastery | Passive | Activate 9 Magic | Maintain 5/round, CD 6 | -2 cost to spells |
-| Reality Break | Active | 10 Magic | CD 5 | Enemy loses next turn |
-| Arcane Titan | Passive | Activate 10 Magic | Maintain 5/round, CD 6 | Double pool regen |
-| Keeper’s Wrath | Active | 10 Magic | CD 5 | 6d12 damage |
-| Spell Immortality | Passive | Activate 10 Magic | Maintain 5/round, CD 6 | Immune to spell damage |
+| Ability | Type | Cost | Boost | Cooldown | Effect |
+|---|---|---:|:--:|---:|---|
+| Cataclysm | Active | 10 Magic | N | CD 5 | 5d12 AoE |
+| Arcane Ascension | Passive | Activate 9 Magic | N | Maintain 5/round, CD 6 | +5 spell damage |
+| Eternal Flame | Active | 9 Magic | N | CD 5 | 4d12 fire + Burn |
+| Arcane Overlord | Passive | Activate 9 Magic | N | Maintain 5/round, CD 6 | +4 spell attack rolls |
+| Void Rift | Active | 10 Magic | N | CD 5 | Teleport + 5d10 damage |
+| Arcane Mastery | Passive | Activate 9 Magic | N | Maintain 5/round, CD 6 | -2 cost to spells |
+| Reality Break | Active | 10 Magic | N | CD 5 | Enemy loses next turn |
+| Arcane Titan | Passive | Activate 10 Magic | N | Maintain 5/round, CD 6 | Double pool regen |
+| Keeper’s Wrath | Active | 10 Magic | N | CD 5 | 6d12 damage |
+| Spell Immortality | Passive | Activate 10 Magic | N | Maintain 5/round, CD 6 | Immune to spell damage |
