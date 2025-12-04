@@ -16,6 +16,89 @@ This single-file reference collects core mechanics, pools, and common rules used
 | 1     | [Action(s)]   | [Start → End]| [Start → End]| [Start → End]| [Start → End]| [Ability (X rounds left)] |
 
 ## Character Creation
+ 
+## Basic Combat
+
+This section summarizes core combat mechanics: attack rolls, damage, armor, saves, checks, advantage, and turn/timing rules.
+
+### Attack rolls and damage
+
+- **Melee attack roll:** Roll 1d20 + STR modifier + attack roll bonuses (e.g., Weapon Focus, Arcane Domination). Hit if total ≥ target AC.
+
+- **Modifier formula:** stat mod = floor((STAT - 10) / 2).
+
+- **Ranged attack roll:** Roll 1d20 + DEX modifier + attack roll bonuses. Hit if total ≥ AC.
+
+- **Finesse melee:** If an item/ability grants finesse, you may use DEX instead of STR for attack and damage.
+
+- **Spell attack:** Roll 1d20 + casting stat modifier (INT for Arcane; WIS for Faith) + spell attack bonuses. Hit if total ≥ AC.
+
+- **Damage (melee):** Weapon damage dice + STR modifier + listed ability bonuses (e.g., Power Strike adds dice, Weapon Mastery adds flat damage). If an ability specifies different dice or doubles damage, follow the ability text and then add STR unless the ability states otherwise.
+
+- **Damage (ranged):** Weapon damage dice + DEX modifier.
+
+- **Damage (spells):** Use the spell’s listed dice; add spell damage bonuses when specified (e.g., Arcane Precision, Spell Mastery).
+
+- **Critical hits:** Natural 20 = critical. Double the attack's damage dice (do not double flat modifiers), then apply on-hit riders. Natural 1 = automatic miss.
+
+- **Armor interaction:** "Ignores armor" bypasses armor and shield bonuses to AC but not base 10 or other non-armor AC bonuses. Apply resistances or damage reductions after rolling damage.
+
+### Armor class and initiative
+
+- **Armor Class (AC):** AC = 10 + Armor bonus + Shield bonus + DEX mod + misc AC bonuses.
+
+- **+AC effects:** Abilities like Guard Stance, Mage Armor, Iron Defense add to misc AC bonuses.
+
+- **Initiative:** Initiative = 1d20 + DEX mod + initiative bonuses. Advantage/disadvantage on initiative follows the standard advantage rules.
+
+- **Turn order:** Determine at combat start; ties resolved by higher DEX mod, then re-roll if still tied.
+
+### Saving throws and spell DCs
+
+- **Saves:** Fortitude (CON), Reflex (DEX), Will (WIS). Use these for poisons, area hazards, and mind effects respectively.
+
+- **Making a save:** Roll 1d20 + save modifier (stat mod) + bonuses from abilities or equipment.
+
+- **Spell / effect DC:** Spell DC = 10 + casting stat mod + DC bonuses (if any). Use INT for Arcane spells and WIS for Faith spells.
+
+- **On success:** The target takes listed reduced effect (e.g., half damage) or negates the effect if the ability spells that out.
+
+### Stat checks and difficulty classes
+
+- **Ability check:** Roll 1d20 + relevant stat modifier + situational/tool bonuses. Meet or beat the DC to succeed.
+
+- **Contested checks:** Both parties roll 1d20 + modifiers; higher total wins (ties favor defender).
+
+- **Suggested DC tiers:**
+
+	- Easy: 10
+	- Moderate: 15
+	- Hard: 20
+	- Extreme: 25
+	- Epic: 30
+
+- **Passive scores:** Use 10 + WIS mod + bonuses for passive sensing checks.
+
+### Advantage and disadvantage
+
+- **Advantage:** Roll 2d20, take the higher. Granted by specific effects (e.g., Battle Awareness).
+
+- **Disadvantage:** Roll 2d20, take the lower. Applied by effects such as War Cry.
+
+- **Stacking:** Multiple instances do not stack; one advantage and one disadvantage cancel to a normal roll.
+
+### Turn structure and timing integration
+
+- **Round structure:** Each round you may take 1 action. Bonus actions require a listed ability that grants one. Reactions trigger only when allowed (e.g., Counterattack).
+
+- **Cooldowns:** When you use an ability, set its cooldown in rounds; decrement at the end of your turns. Abilities cannot be used while on cooldown.
+
+- **Pools and upkeep:** Spend pool points to activate abilities. Passives that are activated may require a per-round maintain cost as listed.
+
+- **Regeneration and rests:** Follow Vital Regeneration and Pool Refill rules elsewhere in this file. Regeneration does not trigger at 0 HP.
+
+- **Movement:** Abilities that grant movement (e.g., Juggernaut Charge, Blink Step) resolve positioning as part of the same action unless stated otherwise.
+
 
 Essentials for creating a character and a compact, tabular view of starter abilities.
 
@@ -46,43 +129,43 @@ Essentials for creating a character and a compact, tabular view of starter abili
 
 #### Martial Path (starter options)
 
-| Ability | Cost (CP) | Cooldown | Effect |
-|---|---:|---:|---|
-| Power Strike | 1 CP | 1 round | +2 damage once/turn |
-| Shield Bash | 2 CP | 2 rounds | Knock prone on hit |
-| Whirlwind | 3 CP | 3 rounds | Attack all adjacent enemies |
-| Battle Cry | 3 CP | 3 rounds | Allies gain +2 damage for 1 round |
-| Juggernaut | 5 CP | 5 rounds | Once/day ignore all damage for 1 round |
+| Ability | Cost (CP) | Boost | Cooldown | Effect |
+|---|---:|:--:|---:|---|
+| Power Strike | 1 CP | N | 1 round | +2 damage once/turn |
+| Shield Bash | 2 CP | N | 2 rounds | Knock prone on hit |
+| Whirlwind | 3 CP | N | 3 rounds | Attack all adjacent enemies |
+| Battle Cry | 3 CP | N | 3 rounds | Allies gain +2 damage for 1 round |
+| Juggernaut | 5 CP | N | 5 rounds | Once/day ignore all damage for 1 round |
 
 #### Magic Path (starter options)
 
-| Ability | Cost (CP) | Cooldown | Effect |
-|---|---:|---:|---|
-| Magic Missile | 1 CP | 1 round | Auto-hit 1d4 damage (1 missile per 2 levels) |
-| Fireball | 2 CP | 2 rounds | AoE 2d6 damage |
-| Arcane Shield | 2 CP | 2 rounds | Reduce damage by half for 1 round |
-| Teleport | 3 CP | 3 rounds | Move anywhere in room |
-| Meteor Storm | 5 CP | 5 rounds | Once/day 6d6 AoE |
+| Ability | Cost (CP) | Boost | Cooldown | Effect |
+|---|---:|:--:|---:|---|
+| Magic Missile | 1 CP | N | 1 round | Auto-hit 1d4 damage (1 missile per 2 levels) |
+| Fireball | 2 CP | Y | 2 rounds | AoE 2d6 damage + X times boost |
+| Arcane Shield | 2 CP | N | 2 rounds | Reduce damage by half for 1 round |
+| Teleport | 3 CP | N | 3 rounds | Move anywhere in room |
+| Meteor Storm | 5 CP | N | 5 rounds | Once/day 6d6 AoE |
 
 #### Faith Path (starter options)
 
-| Ability | Cost (CP) | Cooldown | Effect |
-|---|---:|---:|---|
-| Heal | 1 CP | 1 round | Restore 1d6 HP |
-| Bless | 2 CP | 2 rounds | Ally gains +2 to rolls for 1 round |
-| Revive | 3 CP | 3 rounds | Bring ally back at 1 HP |
-| Divine Smite | 3 CP | 3 rounds | +2d6 radiant damage |
-| Miracle | 5 CP | 5 rounds | Once/day negate death (self or ally) |
+| Ability | Cost (CP) | Boost | Cooldown | Effect |
+|---|---:|:--:|---:|---|
+| Heal | 1 CP | N | 1 round | Restore 1d6 HP |
+| Bless | 2 CP | N | 2 rounds | Ally gains +2 to rolls for 1 round |
+| Revive | 3 CP | N | 3 rounds | Bring ally back at 1 HP |
+| Divine Smite | 3 CP | N | 3 rounds | +2d6 radiant damage |
+| Miracle | 5 CP | N | 5 rounds | Once/day negate death (self or ally) |
 
 #### Stealth Path (starter options)
 
-| Ability | Cost (CP) | Cooldown | Effect |
-|---|---:|---:|---|
-| Sneak Attack | 1 CP | 1 round | +1d6 damage when hidden |
-| Quick Step | 2 CP | 2 rounds | Bonus move, avoid opportunity attacks |
-| Trap Trigger | 2 CP | 2 rounds | Reaction: trigger trap early |
-| Phantom Cloak | 3 CP | 3 rounds | Invisibility once/day |
-| Assassin’s Mark | 5 CP | 5 rounds | Once/day auto-crit Sneak Attack |
+| Ability | Cost (CP) | Boost | Cooldown | Effect |
+|---|---:|:--:|---:|---|
+| Sneak Attack | 1 CP | N | 1 round | +1d6 damage when hidden |
+| Quick Step | 2 CP | N | 2 rounds | Bonus move, avoid opportunity attacks |
+| Trap Trigger | 2 CP | N | 2 rounds | Reaction: trigger trap early |
+| Phantom Cloak | 3 CP | N | 3 rounds | Invisibility once/day |
+| Assassin’s Mark | 5 CP | N | 5 rounds | Once/day auto-crit Sneak Attack |
 
 ## Character Example
 
@@ -131,35 +214,35 @@ The original wiki contains pre-made ability tables — these are retained below 
 
 ### Martial Abilities (Strength + Constitution)
 
-| Ability | Cost (Martial Points) | Cooldown | Effect |
-|---|---:|---|---|
-| Power Strike | 2 | 1 round | Double weapon damage on next attack |
-| Whirlwind Attack | 3 | 2 rounds | Strike all adjacent enemies |
-| Shield Bash | 2 | 1 round | Knock enemy prone, deal 1d6 damage |
-| Second Wind | 3 | 2 rounds | Heal 1d8 HP |
-| Juggernaut Charge | 4 | 3 rounds | Move + attack in one action, deal +1d8 damage |
+| Ability | Cost (Martial Points) | Boost | Cooldown | Effect |
+|---|---:|:--:|---:|---|
+| Power Strike | 2 | N | 1 round | Double weapon damage on next attack |
+| Whirlwind Attack | 3 | N | 2 rounds | Strike all adjacent enemies |
+| Shield Bash | 2 | N | 1 round | Knock enemy prone, deal 1d6 damage |
+| Second Wind | 3 | N | 2 rounds | Heal 1d8 HP |
+| Juggernaut Charge | 4 | N | 3 rounds | Move + attack in one action, deal +1d8 damage |
 
 ### Magic Abilities (Intelligence + Wisdom)
 
-| Ability | Cost (Magic Points) | Cooldown | Effect |
-|---|---:|---|---|
-| Magic Missile | 2 | 1 round | Auto-hit, 1d4+Int damage (1 missile per 2 levels) |
-| Elemental Bolt | 3 | 2 rounds | 1d8 damage + status (burn, slow, shock) |
-| Arcane Shield | 3 | 2 rounds | Temp HP = Int × 2 |
-| Blink Step | 4 | 3 rounds | Teleport 10 ft |
-| Mana Surge | 5 | 4 rounds | Restore 1d4 spent points in Magic pool |
+| Ability | Cost (Magic Points) | Boost | Cooldown | Effect |
+|---|---:|:--:|---:|---|
+| Magic Missile | 2 | N | 1 round | Auto-hit, 1d4+Int damage (1 missile per 2 levels) |
+| Elemental Bolt | 3 | N | 2 rounds | 1d8 damage + status (burn, slow, shock) |
+| Arcane Shield | 3 | N | 2 rounds | Temp HP = Int × 2 |
+| Blink Step | 4 | N | 3 rounds | Teleport 10 ft |
+| Mana Surge | 5 | N | 4 rounds | Restore 1d4 spent points in Magic pool |
 
 ## Bonus Actions (sample)
 
 The wiki contains tiered bonus-action lists. Below is a compact table for Tier 1 Martial bonus actions (others can be converted on request).
 
-| Tier | Ability | Cost | Cooldown | Effect |
-|---:|---|---:|---:|---|
-| 1 | Quick Guard | 1 Martial | 1 | +1 AC until next turn |
-| 1 | Weapon Shift | 1 Martial | 0 | Swap weapon without penalty |
-| 1 | Battle Shout | 2 Martial | 2 | Allies +1 damage this round |
-| 1 | Brace | 1 Martial | 1 | Resist knockback |
-| 1 | Quick Strike | 1 Martial | 0 | 1d4 damage |
+| Tier | Ability | Cost | Boost | Cooldown | Effect |
+|---:|---|---:|:--:|---:|---|
+| 1 | Quick Guard | 1 Martial | N | 1 | +1 AC until next turn |
+| 1 | Weapon Shift | 1 Martial | N | 0 | Swap weapon without penalty |
+| 1 | Battle Shout | 2 Martial | N | 2 | Allies +1 damage this round |
+| 1 | Brace | 1 Martial | N | 1 | Resist knockback |
+| 1 | Quick Strike | 1 Martial | N | 0 | 1d4 damage |
 
 ---
 
