@@ -46,43 +46,43 @@ Essentials for creating a character and a compact, tabular view of starter abili
 
 #### Martial Path (starter options)
 
-| Ability | Cost (CP) | Cooldown | Effect |
-|---|---:|---:|---|
-| Power Strike | 1 CP | 1 round | +2 damage once/turn |
-| Shield Bash | 2 CP | 2 rounds | Knock prone on hit |
-| Whirlwind | 3 CP | 3 rounds | Attack all adjacent enemies |
-| Battle Cry | 3 CP | 3 rounds | Allies gain +2 damage for 1 round |
-| Juggernaut | 5 CP | 5 rounds | Once/day ignore all damage for 1 round |
+| Ability | Cost (CP) | Boost | Cooldown | Effect |
+|---|---:|:--:|---:|---|
+| Power Strike | 1 CP | N | 1 round | +2 damage once/turn |
+| Shield Bash | 2 CP | N | 2 rounds | Knock prone on hit |
+| Whirlwind | 3 CP | N | 3 rounds | Attack all adjacent enemies |
+| Battle Cry | 3 CP | N | 3 rounds | Allies gain +2 damage for 1 round |
+| Juggernaut | 5 CP | N | 5 rounds | Once/day ignore all damage for 1 round |
 
 #### Magic Path (starter options)
 
-| Ability | Cost (CP) | Cooldown | Effect |
-|---|---:|---:|---|
-| Magic Missile | 1 CP | 1 round | Auto-hit 1d4 damage (1 missile per 2 levels) |
-| Fireball | 2 CP | 2 rounds | AoE 2d6 damage |
-| Arcane Shield | 2 CP | 2 rounds | Reduce damage by half for 1 round |
-| Teleport | 3 CP | 3 rounds | Move anywhere in room |
-| Meteor Storm | 5 CP | 5 rounds | Once/day 6d6 AoE |
+| Ability | Cost (CP) | Boost | Cooldown | Effect |
+|---|---:|:--:|---:|---|
+| Magic Missile | 1 CP | N | 1 round | Auto-hit 1d4 damage (1 missile per 2 levels) |
+| Fireball | 2 CP | Y | 2 rounds | AoE 2d6 damage + X times boost |
+| Arcane Shield | 2 CP | N | 2 rounds | Reduce damage by half for 1 round |
+| Teleport | 3 CP | N | 3 rounds | Move anywhere in room |
+| Meteor Storm | 5 CP | N | 5 rounds | Once/day 6d6 AoE |
 
 #### Faith Path (starter options)
 
-| Ability | Cost (CP) | Cooldown | Effect |
-|---|---:|---:|---|
-| Heal | 1 CP | 1 round | Restore 1d6 HP |
-| Bless | 2 CP | 2 rounds | Ally gains +2 to rolls for 1 round |
-| Revive | 3 CP | 3 rounds | Bring ally back at 1 HP |
-| Divine Smite | 3 CP | 3 rounds | +2d6 radiant damage |
-| Miracle | 5 CP | 5 rounds | Once/day negate death (self or ally) |
+| Ability | Cost (CP) | Boost | Cooldown | Effect |
+|---|---:|:--:|---:|---|
+| Heal | 1 CP | N | 1 round | Restore 1d6 HP |
+| Bless | 2 CP | N | 2 rounds | Ally gains +2 to rolls for 1 round |
+| Revive | 3 CP | N | 3 rounds | Bring ally back at 1 HP |
+| Divine Smite | 3 CP | N | 3 rounds | +2d6 radiant damage |
+| Miracle | 5 CP | N | 5 rounds | Once/day negate death (self or ally) |
 
 #### Stealth Path (starter options)
 
-| Ability | Cost (CP) | Cooldown | Effect |
-|---|---:|---:|---|
-| Sneak Attack | 1 CP | 1 round | +1d6 damage when hidden |
-| Quick Step | 2 CP | 2 rounds | Bonus move, avoid opportunity attacks |
-| Trap Trigger | 2 CP | 2 rounds | Reaction: trigger trap early |
-| Phantom Cloak | 3 CP | 3 rounds | Invisibility once/day |
-| Assassin’s Mark | 5 CP | 5 rounds | Once/day auto-crit Sneak Attack |
+| Ability | Cost (CP) | Boost | Cooldown | Effect |
+|---|---:|:--:|---:|---|
+| Sneak Attack | 1 CP | N | 1 round | +1d6 damage when hidden |
+| Quick Step | 2 CP | N | 2 rounds | Bonus move, avoid opportunity attacks |
+| Trap Trigger | 2 CP | N | 2 rounds | Reaction: trigger trap early |
+| Phantom Cloak | 3 CP | N | 3 rounds | Invisibility once/day |
+| Assassin’s Mark | 5 CP | N | 5 rounds | Once/day auto-crit Sneak Attack |
 
 ## Character Example
 
@@ -131,35 +131,35 @@ The original wiki contains pre-made ability tables — these are retained below 
 
 ### Martial Abilities (Strength + Constitution)
 
-| Ability | Cost (Martial Points) | Cooldown | Effect |
-|---|---:|---|---|
-| Power Strike | 2 | 1 round | Double weapon damage on next attack |
-| Whirlwind Attack | 3 | 2 rounds | Strike all adjacent enemies |
-| Shield Bash | 2 | 1 round | Knock enemy prone, deal 1d6 damage |
-| Second Wind | 3 | 2 rounds | Heal 1d8 HP |
-| Juggernaut Charge | 4 | 3 rounds | Move + attack in one action, deal +1d8 damage |
+| Ability | Cost (Martial Points) | Boost | Cooldown | Effect |
+|---|---:|:--:|---:|---|
+| Power Strike | 2 | N | 1 round | Double weapon damage on next attack |
+| Whirlwind Attack | 3 | N | 2 rounds | Strike all adjacent enemies |
+| Shield Bash | 2 | N | 1 round | Knock enemy prone, deal 1d6 damage |
+| Second Wind | 3 | N | 2 rounds | Heal 1d8 HP |
+| Juggernaut Charge | 4 | N | 3 rounds | Move + attack in one action, deal +1d8 damage |
 
 ### Magic Abilities (Intelligence + Wisdom)
 
-| Ability | Cost (Magic Points) | Cooldown | Effect |
-|---|---:|---|---|
-| Magic Missile | 2 | 1 round | Auto-hit, 1d4+Int damage (1 missile per 2 levels) |
-| Elemental Bolt | 3 | 2 rounds | 1d8 damage + status (burn, slow, shock) |
-| Arcane Shield | 3 | 2 rounds | Temp HP = Int × 2 |
-| Blink Step | 4 | 3 rounds | Teleport 10 ft |
-| Mana Surge | 5 | 4 rounds | Restore 1d4 spent points in Magic pool |
+| Ability | Cost (Magic Points) | Boost | Cooldown | Effect |
+|---|---:|:--:|---:|---|
+| Magic Missile | 2 | N | 1 round | Auto-hit, 1d4+Int damage (1 missile per 2 levels) |
+| Elemental Bolt | 3 | N | 2 rounds | 1d8 damage + status (burn, slow, shock) |
+| Arcane Shield | 3 | N | 2 rounds | Temp HP = Int × 2 |
+| Blink Step | 4 | N | 3 rounds | Teleport 10 ft |
+| Mana Surge | 5 | N | 4 rounds | Restore 1d4 spent points in Magic pool |
 
 ## Bonus Actions (sample)
 
 The wiki contains tiered bonus-action lists. Below is a compact table for Tier 1 Martial bonus actions (others can be converted on request).
 
-| Tier | Ability | Cost | Cooldown | Effect |
-|---:|---|---:|---:|---|
-| 1 | Quick Guard | 1 Martial | 1 | +1 AC until next turn |
-| 1 | Weapon Shift | 1 Martial | 0 | Swap weapon without penalty |
-| 1 | Battle Shout | 2 Martial | 2 | Allies +1 damage this round |
-| 1 | Brace | 1 Martial | 1 | Resist knockback |
-| 1 | Quick Strike | 1 Martial | 0 | 1d4 damage |
+| Tier | Ability | Cost | Boost | Cooldown | Effect |
+|---:|---|---:|:--:|---:|---|
+| 1 | Quick Guard | 1 Martial | N | 1 | +1 AC until next turn |
+| 1 | Weapon Shift | 1 Martial | N | 0 | Swap weapon without penalty |
+| 1 | Battle Shout | 2 Martial | N | 2 | Allies +1 damage this round |
+| 1 | Brace | 1 Martial | N | 1 | Resist knockback |
+| 1 | Quick Strike | 1 Martial | N | 0 | 1d4 damage |
 
 ---
 
