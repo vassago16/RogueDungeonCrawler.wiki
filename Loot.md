@@ -154,3 +154,17 @@
 | 3    | Armor   | 18  | Shadowweave Cloak     | +3 Stealth pool regen per round.                                            |
 | 3    | Weapon  | 19  | Bow of the Eclipse    | On hit, regain 3 Stealth pool points.                                       |
 | 3    | Scroll  | 20  | Scroll of Time Warp   | Learn Time Warp (DC 16 INT check).                                          |
+
+
+
+# 📜 Tier 1 Artifact Loot Table
+
+| Roll (d20) | Artifact Name              | Type     | Effect                                                                 | Usage                          | Balance Notes                                                                 | Flavor Text |
+|------------|----------------------------|----------|------------------------------------------------------------------------|--------------------------------|--------------------------------------------------------------------------------|-------------|
+| 1–5        | Potion of Minor Healing    | Consumable | Restore 1d6 HP                                                         | One‑time use                   | Core consumable, keeps players alive without breaking tension                  | “A simple vial of red liquid, warm to the touch.” |
+| 6–8        | Scroll of Arcane Insight   | Consumable | +2 to spell attack rolls for one round                                 | One‑time use                   | Boosts accuracy, encourages tactical timing                                    | “The parchment hums faintly with stored wisdom.” |
+| 9–11       | Bone Charm                 | Trinket  | +1 Faith pool while carried                                            | Passive until lost/destroyed    | Small pool bump, fits Tier 1 balance                                           | “A cracked bone etched with runes of devotion.” |
+| 12–14      | Ring of Flickering Flame   | Artifact | Cast *Fireball* once per run without spending Magic points             | One‑time activation             | Consumable‑like power spike, balanced by single use                            | “The ring flickers with a trapped ember, eager to be unleashed.” |
+| 15–16      | Amulet of Whispering Shadows | Trinket  | Once per run, impose disadvantage on all enemy attacks for one round   | One‑time activation             | Defensive consumable, mirrors Minor Illusion but stronger                      | “A black gem whispers warnings in your ear.” |
+| 17–18      | Charm of Steadfast Steel   | Trinket  | +1 Martial pool while carried                                          | Passive until lost/destroyed    | Minor martial boost, keeps scaling fair                                        | “A shard of steel bound in leather cord.” |
+| 19–20      | Lantern of Fading Light    | Artifact | Reveal hidden traps in the next room                                   | One‑time activation             | Utility artifact, prevents sudden death traps                                  | “Its flame sputters, revealing dangers unseen.” |

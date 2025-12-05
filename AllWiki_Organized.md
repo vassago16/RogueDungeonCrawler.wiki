@@ -2,12 +2,24 @@
 # Rogue Dungeon Crawler — Organized Reference
 ***
 
+## Table of Contents
+
+1. **Core Mechanics** – Overview, Basic Combat, Chained Action System, Pool Regeneration
+2. **Character System** – Character Creation, Progression, Starter Abilities, Example Character
+3. **Ability Reference** – Full tier conversions for all paths (Martial, Magic, Faith, Stealth)
+4. **Quick Reference** – Bonus actions, common ability tables
+5. **Optional Modules** – Retreat mechanics, branching paths, solo death system
+
+---
+
+# Core Mechanics
+
 ## Overview
 
 This single-file reference collects core mechanics, pools, and common rules used across the wiki.
 
-- Vital Regeneration: Heal CON modifier HP per round (minimum 1). Stacks with consumables and Second Wind. Does not trigger at 0 HP. Cannot exceed max HP.
-- Pool Refill: Base refill is 1 point per round; stat bonus: +1 per round for every 5 points in governing stats. Short Rest: restore 50% of each pool. Long Rest: restore all pools.
+- **Vital Regeneration:** Heal CON modifier HP per round (minimum 1). Stacks with consumables and Second Wind. Does not trigger at 0 HP. Cannot exceed max HP.
+- **Pool Refill:** Base refill is 1 point per round; stat bonus: +1 per round for every 5 points in governing stats. Short Rest: restore 50% of each pool. Long Rest: restore all pools.
 
 ### Combat Timing (quick tracker)
 
@@ -15,8 +27,6 @@ This single-file reference collects core mechanics, pools, and common rules used
 |-------|---------------|--------------|------------|-----------:|--------------:|------------------|
 | 1     | [Action(s)]   | [Start → End]| [Start → End]| [Start → End]| [Start → End]| [Ability (X rounds left)] |
 
-## Character Creation
- 
 ## Basic Combat
 
 This section summarizes core combat mechanics: attack rolls, damage, armor, saves, checks, advantage, and turn/timing rules.
@@ -98,9 +108,199 @@ This section summarizes core combat mechanics: attack rolls, damage, armor, save
 - **Regeneration and rests:** Follow Vital Regeneration and Pool Refill rules elsewhere in this file. Regeneration does not trigger at 0 HP.
 
 - **Movement:** Abilities that grant movement (e.g., Juggernaut Charge, Blink Step) resolve positioning as part of the same action unless stated otherwise.
- - **Movement:** Abilities that grant movement (e.g., Juggernaut Charge, Blink Step) resolve positioning as part of the same action unless stated otherwise.
 
-### 🔗 Chained Action System
+---
+
+## 🔗 Chained Action System
+
+### 📜 Core Concept
+
+* Each round, a player may attempt **multiple actions** (Attack, Bonus Action, Reaction, Utility).
+* Chaining actions **increases pool spend** and **stresses cooldowns**, pushing players toward exhaustion.
+* The system rewards **variety** (different abilities chained together) and punishes **spamming one move**.
+
+### ⚔️ Action Chain Rules
+
+* **Base Actions per Round:** 1 Action + 1 Bonus Action + 1 Reaction (if triggered).
+
+* **Chain Slots:** Players may add **extra actions** by spending pool points aggressively.
+
+	* **Tier 1:** Max 2 chained actions per round.
+	* **Tier 2:** Max 3 chained actions per round.
+	* **Tier 3:** Max 4 chained actions per round.
+
+* **Chain Cost Multiplier:**
+
+	* 1st action = normal cost.
+	* 2nd chained action = +1 pool cost.
+	* 3rd chained action = +2 pool cost.
+	* 4th chained action = +3 pool cost.
+
+* **Cooldown Stress:**
+
+	* Each chained action adds **+1 round to cooldown** of that ability.
+	* Example: Heavy Swing (CD 1) used as 2nd chained action → CD becomes 2.
+
+### 🛡️ Survival & Recharge
+
+* **Exhaustion Phase:** When pools drop below 25%, player can only use **basic attacks** and **passives**.
+* **Recharge Opportunities:**
+	* Short Rest (Shrine, Safe Room) → restore 50% pools.
+	* Long Rest (Tier break) → full restore.
+	* Consumables (potions, scrolls) → restore specific pools.
+
+### 🎯 Example — Tier 2 Combat Round
+
+You vs Skeleton Champion (HP 40).
+
+* **Action 1:** Improved Power Strike (4 Martial). Damage 2d10+STR = 17. Champion HP = 23.
+* **Action 2 (Chain):** Heavy Swing (2 Martial +1 chain cost = 3). Damage 1d8+STR = 12. Champion HP = 11.
+* **Bonus Action:** Quick Strike (0 cost). Damage 1d6+STR = 9. Champion slain.
+* **Total Spend:** 7 Martial in one round.
+* **Cooldown Stress:** Heavy Swing CD 1 → CD 2.
+
+👉 You burned nearly half your Martial pool in one round. If you keep chaining, you'll hit exhaustion quickly, forcing you to **survive until recharge**.
+
+### 🧩 Why This Works
+
+* **Encourages variety:** Players need multiple abilities to chain effectively.
+* **Pushes pool spend:** Big burst turns drain resources, creating tension.
+* **Cooldown stress:** Prevents spamming one ability.
+* **Survival loop:** Players must endure downtime until recharge, making dungeon pacing more dramatic.
+
+---
+
+## 🔋 Pool Regeneration Rules
+
+* **Base refill:** 1 point per round (for every pool).
+* **Stat bonus:** +1 per round for every 5 points in the governing stats.
+* **Short Rest:** Restores 50% of each pool.
+* **Long Rest:** Restores all pools.
+
+---
+
+# Character System
+
+## Character Creation
+
+This module extends the Rogue Dungeon Crawler ruleset with a **tactical withdrawal mechanic**.  
+It is **not part of the core system** but can be adopted as a house rule to add survival tension.
+
+---
+
+---
+
+### 📜 Retreat Action
+- **Declaration:** At the start of your turn, declare a retreat attempt.
+- **Check:** Roll a contested check (Player DEX vs Enemy Reflex).
+  - Success → Retreat succeeds.
+  - Failure → Enemies gain **free attacks of opportunity**.
+
+---
+
+### 🛡️ Regroup Phase
+- On success, the player withdraws to the **last Rest Chamber or Checkpoint**.
+- **Resource Reset:**
+  - HP restored to **50% of max**.
+  - Pools restored to **50% of max**.
+  - All cooldowns cleared.
+- **Dungeon State:** Enemies remain alive and dungeon layout persists.
+
+---
+
+### ⚠️ Costs & Consequences
+- **XP Penalty:** Lose **25% of XP earned in the current run**.
+- **Shade Risk:** If retreat occurs with <25% pools remaining, roll a **Will save DC 15**.
+  - Success → Retreat holds.
+  - Failure → Retreat collapses into a **Shade Room duel**.
+
+---
+
+### 🎯 Design Notes (Retreat)
+
+- **Purpose:** Provides a panic button for solo players besides consumables.
+- **Balance:** Retreat is possible but costly, preserving rogue‑lite tension.
+- **Integration:** Works alongside existing Short Rest, Long Rest, and Consumable recovery rules.
+- **Flavor:** Adds narrative drama — fleeing through corridors, regrouping at shrines, or collapsing at checkpoints.
+
+---
+
+## 🏰 Optional Module: Branching Retreat Paths
+
+This module expands dungeon flow by allowing **alternate paths** to appear when a player retreats.  
+It adds risk/reward tension: bypassing a room but facing harder encounters.
+
+---
+
+### 📜 Path Discovery
+- **Trigger:** When a player retreats from a room, roll to check if an alternate path is found.
+- **Discovery Chance:** Roll 1d100.
+  - 01–40 → No alternate path (forced to regroup at checkpoint).
+  - 41–80 → Alternate path discovered.
+  - 81–100 → Secret path discovered (rare, harder but with bonus loot).
+
+---
+
+### 🛡️ Alternate Path Rules
+- **Bypass:** The player skips the room they retreated from.
+- **Harder Encounters:** All rooms on the new path are upgraded:
+  - Traps deal +1 die of damage (e.g., 2d6 → 3d6).
+  - Monsters gain +25% HP and +1 to attack rolls.
+  - Ambush frequency increases (20% → 40%).
+- **XP Scaling:** Encounters on alternate paths award +25% XP to reflect higher danger.
+
+---
+
+### ⚠️ Secret Path Variant
+- **Discovery (81–100):** Secret path unlocked.
+- **Rules:**
+  - Encounters are **elite versions** (monsters +50% HP, bosses +100% HP).
+  - Traps impose disadvantage on saves.
+  - Guaranteed **rare loot cache** at the end.
+- **XP Scaling:** +50% XP per encounter.
+
+---
+
+### 🎲 Integration with Dungeon Guide
+- **Room Table Addition:**  
+  - Alternate Path (special) may replace a Rest Chamber when retreat succeeds.  
+  - Frequency: 1 per dungeon run maximum.  
+- **Narrative Flavor:** Corridors split, hidden doors open, or collapsing walls reveal new tunnels.
+
+---
+
+### 🎯 Design Notes (Branching Paths)
+
+- **Purpose:** Adds branching tension and replayability.  
+- **Balance:** Alternate paths are harder but reward more XP/loot.  
+- **Player Agency:** Retreat becomes a gamble — regroup safely or risk a harder alternate route.  
+- **Rogue‑lite Loop:** Keeps dungeon unpredictable while preserving pacing rules.
+
+---
+
+## 💀 Optional Module: Solo Player Death
+
+### Mechanics
+
+- **Dead Player:** The actual character who just fell in the dungeon. Pulled into the Shade Room upon death. Fights at half HP/pools (weakened state).
+
+- **Mortis (Player-Shade):** The shadow entity born from the Dead Player's stats, pools, and abilities. Always starts at full HP/pools. Represents the inevitability of death — the player must overcome it to rise again.
+
+### Duel Outcomes
+
+- **Dead Player defeats Mortis → "Rise from the dead."**
+  - Respawn exactly where they fell.
+  - HP/pools reset to half.
+  - Unspent CP/XP reclaimed.
+  - Dungeon state continues (boss/enemies keep current HP).
+
+- **Mortis defeats Dead Player → "Dragged into death."**
+  - Respawn at the last checkpoint (first room of previous tier).
+  - All CP/XP from that run lost permanently.
+  - Dungeon resets fully.
+
+---
+# 🔗 Chained Action System
 
 #### 📜 Core Concept
 
@@ -158,16 +358,16 @@ You vs Skeleton Champion (HP 40).
 * **Survival loop:** Players must endure downtime until recharge, making dungeon pacing more dramatic.
 Essentials for creating a character and a compact, tabular view of starter abilities.
 
-### Rules
+# Rules
 
-- Starting CP: 75 Character Points (CP).
-- Stats: Begin at 0; minimum 8; maximum 18; cost: 1 CP = +1 stat point.
+- Starting CP: 27 Character Points (CP).
+- Stats: Begin at 8; minimum 8; maximum 18; cost: 1 CP = +1 stat point.
 - Pools (derived, not purchased): Martial = STR ÷ 2; Magic = INT ÷ 2; Faith = WIS ÷ 2; Stealth = DEX ÷ 2 (round down, minimum pool = 1).
 - HP: HP = CON + tier bonuses (+2 at Lv 5, +2 at Lv 10, +2 at Lv 15).
 - Abilities: Purchase cost = activation cost (1–5 CP). No free abilities at creation.
 - Banking CP: You may bank CP; unspent CP are lost if you die and fail in the Shade Room.
 
-### Character Creation Steps (concise)
+# Character Creation Steps (concise)
 
 1. Distribute points across six core stats (STR, DEX, CON, INT, WIS, CHA). Min 8 / max 18.
 2. Calculate derived pools:
@@ -181,9 +381,9 @@ Essentials for creating a character and a compact, tabular view of starter abili
 
 3. Choose starting equipment (weapon, light armor, basic items).
 
-### Starter Abilities (CP costs converted to tables)
+## Starter Abilities (CP costs converted to tables)
 
-### Character Progression
+## Character Progression
 
 The table below summarizes XP thresholds, unlocks, and Character Points (CP) awarded by tier and level.
 
@@ -293,9 +493,13 @@ Notes: +5 base HP per Tier level‑up (add CON modifier to the gain). Use CP to 
 - Dragonhide Bulwark (T3): +3 AC | -3 fire dmg per hit | ignore 1 crit/long rest
 - Shadowfang Dagger: 1d6 + DEX | crit siphon 1 HP
 
-## Ability Tables
+---
+
+# Ability Reference
 
 The original wiki contains pre-made ability tables — these are retained below as quick-reference. They are already tabular and kept as-is.
+
+## Quick Reference Tables
 
 ### Martial Abilities (Strength + Constitution)
 
@@ -329,11 +533,19 @@ The wiki contains tiered bonus-action lists. Below is a compact table for Tier 1
 | 1 | Brace | 1 Martial | N | 1 | Resist knockback |
 | 1 | Quick Strike | 1 Martial | N | 0 | 1d4 damage |
 
+## Full Tier Conversions (All Paths)
+
+Below are the tiered abilities converted from numbered lists into tables for every path and bonus-action set.
+
 ---
 
-If you want more of the wiki's numbered sections converted to tables (for example, every tier across every path and bonus actions), tell me and I will convert the remaining lists programmatically and add them to this organized file.
+# Optional Modules
 
-## Full Tier Conversions (All Paths)
+These systems are **not part of the core system** but can be adopted as house rules to enhance specific play experiences.
+
+---
+
+## ⚔️ Optional Module: Retreat & Regroup Rules
 
 Below are the tiered abilities converted from numbered lists into tables for every path and bonus-action set.
 
@@ -490,3 +702,10 @@ Below are the tiered abilities converted from numbered lists into tables for eve
 | Arcane Titan | Passive | Activate 10 Magic | N | Maintain 5/round, CD 6 | Double pool regen |  |
 | Keeper’s Wrath | Active | 10 Magic | N | CD 5 | 6d12 damage |  |
 | Spell Immortality | Passive | Activate 10 Magic | N | Maintain 5/round, CD 6 | Immune to spell damage |  |
+
+
+🔋 Pool Regeneration Rules
+• 	Base refill: 1 point per round (for every pool).
+• 	Stat bonus: +1 per round for every 5 points in the governing stats.
+• 	Short Rest: restores 50% of each pool.
+• 	Long Rest: restores all pools.

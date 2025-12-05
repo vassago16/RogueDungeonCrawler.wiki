@@ -87,6 +87,87 @@
 - **Outcome:** Boss XP should push characters from one level below the next tier into that next tier.
 - **Scaling note:** Boss HP values above reflect the repository's Encounter Scaling Rules (increase base boss HP by ~50%). Use the Encounter Scaling section below to tune Elite/Boss HP further (up to +100% for very hard variants) and to add threshold behaviors at 75%/50%/25% HP.
 
+# 🏰 Dungeon Guide Update: Boss Rooms
+
+Boss rooms are the **meat and potatoes** of the run — the climactic stage where tension peaks and players face their greatest challenges. They should feel larger, more dramatic, and cinematic compared to standard encounters.
+
+---
+
+## ⚔️ Design Principles
+
+* **Scale & Atmosphere:** Boss rooms should be expansive, with unique architecture, lighting, and environmental hazards that set the stage.
+* **Clues & Foreshadowing:** Leading up to the boss room, players encounter lore fragments, environmental hints, or weakened minions that reveal potential weaknesses of the boss.
+* **Cinematic Entry:** Before the fog door rolls in, create a scene — minions performing rituals, guarding treasure, or fleeing in fear — to build anticipation.
+* **Fog Door Mechanic:** Crossing the threshold should feel like entering a cutscene moment. Once inside, the door seals, locking players into the fight.
+
+---
+
+## 🎬 Cinematic Elements
+
+* **Minion Activity:** Minions might be chanting, dragging corpses, or preparing weapons, hinting at the boss’s abilities.
+* **Environmental Storytelling:** Broken weapons, scorch marks, or frozen statues foreshadow the boss’s attack style.
+* **Sound & Visuals:** Echoing roars, flickering torches, or ominous music cues signal the impending battle.
+* **Boss Reveal:** The boss should emerge with a dramatic action — smashing through walls, descending from above, or rising from a ritual circle.
+
+---
+
+## 🧩 Encounter Flow
+
+1. **Approach:** Players notice clues and minion activity.
+2. **Scene:** A cinematic event plays out, setting tone and stakes.
+3. **Fog Door:** The barrier seals the room, locking players in.
+4. **Battle:** Boss fight begins with phase mechanics, minions may join or flee.
+5. **Resolution:** Victory or Shade Room duel upon defeat.
+
+---
+
+## 📊 Design Notes
+
+* Boss rooms should last **4–6 rounds minimum** to emphasize resource management.
+* Use **phases and environmental hazards** to keep fights dynamic.
+* Ensure **clues tie into mechanics** (e.g., minions using fire → boss weak to cold).
+* Treat every boss room as a **cinematic event**, not just a combat encounter.
+```# 🏰 Dungeon Guide Update: Boss Rooms
+
+Boss rooms are the **meat and potatoes** of the run — the climactic stage where tension peaks and players face their greatest challenges. They should feel larger, more dramatic, and cinematic compared to standard encounters.
+
+---
+
+## ⚔️ Design Principles
+
+* **Scale & Atmosphere:** Boss rooms should be expansive, with unique architecture, lighting, and environmental hazards that set the stage.
+* **Clues & Foreshadowing:** Leading up to the boss room, players encounter lore fragments, environmental hints, or weakened minions that reveal potential weaknesses of the boss.
+* **Cinematic Entry:** Before the fog door rolls in, create a scene — minions performing rituals, guarding treasure, or fleeing in fear — to build anticipation.
+* **Fog Door Mechanic:** Crossing the threshold should feel like entering a cutscene moment. Once inside, the door seals, locking players into the fight.
+
+---
+
+## 🎬 Cinematic Elements
+
+* **Minion Activity:** Minions might be chanting, dragging corpses, or preparing weapons, hinting at the boss’s abilities.
+* **Environmental Storytelling:** Broken weapons, scorch marks, or frozen statues foreshadow the boss’s attack style.
+* **Sound & Visuals:** Echoing roars, flickering torches, or ominous music cues signal the impending battle.
+* **Boss Reveal:** The boss should emerge with a dramatic action — smashing through walls, descending from above, or rising from a ritual circle.
+
+---
+
+## 🧩 Encounter Flow
+
+1. **Approach:** Players notice clues and minion activity.
+2. **Scene:** A cinematic event plays out, setting tone and stakes.
+3. **Fog Door:** The barrier seals the room, locking players in.
+4. **Battle:** Boss fight begins with phase mechanics, minions may join or flee.
+5. **Resolution:** Victory or Shade Room duel upon defeat.
+
+---
+
+## 📊 Design Notes
+
+* Boss rooms should last **4–6 rounds minimum** to emphasize resource management.
+* Use **phases and environmental hazards** to keep fights dynamic.
+* Ensure **clues tie into mechanics** (e.g., minions using fire → boss weak to cold).
+* Treat every boss room as a **cinematic event**, not just a combat encounter.
+
 ---
 
 ## 📊 XP pacing quick reference
@@ -193,3 +274,172 @@ These rules consolidate encounter difficulty tuning and intentionally take prece
 
 Use these rules as the canonical reference when constructing or tuning encounters. They supersede conflicting guidance elsewhere in this file; when in doubt, prefer the Encounter Scaling settings above.
 
+# 🎯 Achievement System Goals
+
+The achievement system exists to:
+- Celebrate **player milestones** in a playful, LitRPG style.
+- Encourage **variety in play** (combat chains, resource use, exploration, survival).
+- Provide **small but meaningful rewards** (XP, CP, stat bumps, unlocks).
+- Add **humor and flavor text** that makes every achievement memorable.
+- Scale across tiers (early game = silly, late game = epic).
+
+---
+
+# 🤖 AI Achievement Generator Prompt
+
+**Instruction to AI/GM:**
+"Generate a funny achievement name, flavor text, and reward whenever a player does something notable, unexpected, or hilarious. Achievements should mix humor with LitRPG flair. Keep them short, punchy, and reward with XP, CP, or small stat bumps."
+
+**Examples:**
+- *‘First Blood’* — “You killed your first monster. You’re a natural… or just very lucky.” → +50 XP  
+- *‘Combo Rookie’* — “You chained 3 attacks in one round and somehow didn’t die.” → +1 Martial pool (temporary)  
+- *‘Potion Taster’* — “You drank your first potion. How did it taste? Like regret, probably.” → Unlock potion recipe  
+- *‘Oops, All Fireballs’* — “You cast fireball three times in a row. Subtlety is dead.” → +25 XP  
+- *‘Floor Inspector’* — “You fell into your first pit trap. Gravity is undefeated.” → +1 HP permanent  
+
+---
+
+# 🧩 Usage
+
+Whenever something funny or milestone‑worthy happens:
+1. Roll or decide if it’s achievement‑worthy.  
+2. Generate a name + flavor text (lean into humor).  
+3. Assign a small reward (XP, CP, stat bump, unlock).  
+4. Log it in the player’s achievement sheet.
+
+This keeps the system **dynamic, funny, and personalized** — achievements aren’t just static, they evolve with play.
+
+# 🏆 Achievement Table (Levels 1–20)
+
+## Tier 1 (Lv 1–5)
+| Achievement | Flavor Text | Reward |
+|-------------|-------------|--------|
+| First Blood | “You killed your first monster. You’re a natural… or just very lucky.” | +50 XP |
+| Martial Initiate | “You spent your first pool point.” | +1 CP |
+| Ouch! | “You triggered your first trap.” | +25 XP |
+| Still Standing | “Survived your first trap damage.” | +1 HP permanent |
+| Combo Rookie | “You chained 3 attacks in one round and lived.” | +1 Martial pool (temporary) |
+| Potion Taster | “You drank your first potion. How did it taste?” | Unlock potion crafting recipe |
+| Critical Moment | “The dice gods smile upon you.” | +1d6 bonus damage next attack |
+| Near Death Experience | “You saw the Shade Room… and walked away.” | Permanent +1 HP |
+| First Rest | “The silence between battles is its own reward.” | Pools restored + bonus consumable |
+| Mini‑Boss Slayer | “You toppled your first elite foe.” | +100 XP |
+
+---
+
+## Tier 2 (Lv 6–10)
+| Achievement | Flavor Text | Reward |
+|-------------|-------------|--------|
+| Chain Master | “You burned bright, and nearly burned out.” | Unlock new passive slot |
+| Shield Wall | “The wall holds. The enemy breaks.” | +1 AC until next rest |
+| Boss Slayer | “Legends are written in blood and dice.” | Unlock Tier progression gate |
+| Treasure Hunter | “Shiny things make the world go round.” | +100 XP |
+| Firestarter | “You cast your first offensive spell.” | +1 Magic pool |
+| Counterplay | “You landed your first reaction strike.” | +25 XP |
+| Resourceful | “You survived with <25% pools remaining.” | +1 CP |
+| Team Player | “You saved an ally from death.” | Unlock achievement gate (Faith ability bonus) |
+| Dungeon Explorer | “You cleared your first full dungeon.” | +250 XP |
+| Tactical Rest | “You recharged mid‑fight and lived.” | Pools restored +1 consumable |
+
+---
+
+## Tier 3 (Lv 11–15)
+| Achievement | Flavor Text | Reward |
+|-------------|-------------|--------|
+| Shade Duelist | “You fought death itself… and won.” | Permanent +1 Martial pool |
+| Combo Legend | “Your body screams, but your legend grows.” | Unlock advanced chain bonus (+2 attack rolls when chaining) |
+| Immortal Moment | “You refused to fall.” | Permanent +1 CON |
+| Epic Slayer | “The dungeon remembers your name.” | Unlock Tier 4 gate |
+| Collector’s Pride | “You shine brighter than the loot itself.” | +1 CP |
+| Elemental Adept | “You used 3 different schools of magic in one fight.” | +1 Magic pool permanent |
+| Faithful | “You healed 50+ HP cumulatively.” | Unlock Faith passive slot |
+| Stealth Artist | “You evaded 3 traps in one dungeon.” | +1 Stealth pool |
+| Resource Burn | “You hit 0 in all pools but survived.” | Permanent +1 HP |
+| Legendary Rest | “You recharged after a boss fight.” | Pools fully restored + rare consumable |
+
+---
+
+## Tier 4 (Lv 16–20)
+| Achievement | Flavor Text | Reward |
+|-------------|-------------|--------|
+| Mythic Slayer | “You defeated a Tier 4 boss.” | Unlock Tier 5 gate |
+| Combo Mythic | “You chained 9+ abilities in one round.” | Unlock mythic chain bonus (+3 attack rolls when chaining) |
+| Eternal Survivor | “You survived 3 Shade Room duels.” | Permanent +1 Martial pool |
+| Dungeon Master | “You cleared 10 full dungeons.” | Unlock GM achievement gate |
+| Relic Collector | “You equipped 5 rare items at once.” | +2 CP |
+| Tactical Genius | “You won a fight without taking damage.” | +1 AC permanent |
+| Last Stand | “You killed a boss at <5 HP.” | Permanent +1 STR |
+| Arcane Legend | “You cast 100 spells total.” | +1 Magic pool permanent |
+| Faith Ascendant | “You resurrected an ally.” | Unlock Faith capstone |
+| True Rogue | “You evaded 10 traps total.” | Unlock Stealth capstone |
+
+
+
+# 🎬 Sample Boss Room Script: The Ritual Chamber
+
+## Approach
+- The corridor widens into a vaulted hall.  
+- Torches flicker with unnatural green flame.  
+- Scattered notes and broken weapons hint at fire damage resistance.  
+- Minions chant around a central altar, dragging corpses toward it.
+
+## Scene
+- As players step closer, the chanting grows louder.  
+- Minions raise their blades in unison, then scatter as the fog door materializes.  
+- A cinematic pause: the altar cracks, spilling shadow energy.  
+
+## Fog Door
+- The barrier slams shut behind the party.  
+- The room darkens, torches extinguish, leaving only the altar glow.  
+
+## Boss Reveal
+- The **Shadow Priest** rises from the altar, robes aflame with green fire.  
+- He laughs, summoning spectral chains that rattle across the chamber.  
+- Phase 1 begins: minions flee, leaving the boss alone.  
+
+## Encounter Flow
+1. **Phase 1 (HP 150–100):** Priest uses fire‑resistant shield, forcing players to use cold or physical damage.  
+2. **Phase 2 (HP 99–50):** Chains animate, striking players each round (AoE).  
+3. **Phase 3 (HP 49–0):** Priest enrages, casting Soul Drain and summoning 2 shadow minions.  
+
+## Resolution
+- Victory: altar collapses, revealing loot chest.  
+- Defeat: Shade Room duel triggered, cinematic fade to black.  
+
+---
+
+# 🎯 Design Notes
+- **Clues:** Fire damage resistance foreshadowed by scorch marks and minion chants.  
+- **Cinematic:** Minions performing ritual before fog door seals.  
+- **Phases:** Each stage escalates tension, ensuring 4–6 rounds minimum.  
+- **Payoff:** Boss room feels like a mini‑movie, blending mechanics with narrative.
+
+# 🎬 Additional Boss Room Scripts
+
+## Script 4: The Infernal Forge
+**Approach:** The corridor grows hotter, walls glowing faintly red. Hammer strikes echo from ahead. Clues: shattered weapons suggest the boss can break gear.  
+**Scene:** Minions stoke massive furnaces, hammering molten blades. Sparks fly as the fog door rolls in.  
+**Fog Door:** The heat intensifies, sealing the chamber in a haze of fire.  
+**Boss Reveal:** The Forge Titan rises from the molten pit, wielding a hammer that drips lava.  
+**Encounter Flow:**  
+1. Phase 1 (HP 200–150): Titan smashes weapons, forcing Martial pool penalties.  
+2. Phase 2 (HP 149–75): Lava eruptions deal AoE fire damage each round.  
+3. Phase 3 (HP 74–0): Titan enrages, swinging hammer to collapse parts of the room.  
+**Resolution:** Victory cools the forge, revealing rare weapon loot. Defeat melts players into slag.
+
+---
+
+## Script 5: The Abyssal Library
+**Approach:** Shelves tower overhead, filled with cursed tomes. Whispering voices echo. Clues: burned pages hint at vulnerability to Faith abilities.  
+**Scene:** Minions read forbidden texts aloud, their eyes glowing. The fog door rolls in, silencing the whispers.  
+**Fog Door:** Books fly from shelves, swirling in a storm of pages.  
+**Boss Reveal:** The Archivist floats above the floor, bound in chains of ink, wielding spectral quills.  
+**Encounter Flow:**  
+1. Phase 1 (HP 160–120): Archivist casts knowledge drain, reducing Magic pool.  
+2. Phase 2 (HP 119–60): Summons cursed tomes that explode if not destroyed.  
+3. Phase 3 (HP 59–0): Archivist enrages, casting Word of Oblivion (AoE psychic damage).  
+**Resolution:** Victory collapses the library, revealing scroll loot. Defeat traps players inside a cursed tome.
+
+
+#Combat resolution - %chance for glowing speacial loot
+usualy potions investigation has a chance of triggering a trap or ambush may use abilites to avoid

@@ -1,9 +1,9 @@
 # Character Creation Steps
 ## Character Creation Rules
 
-- **Starting CP:** 75 CP
+- **Starting CP:** 27 CP
 - **Stats:**
-  - Begin at 0
+  - Begin at 8
   - Minimum: 8
   - Maximum: 18
   - Cost: 1 CP = +1 stat point
@@ -22,7 +22,7 @@
   - (Always round down; minimum pool = 1)
 
 ## Step 1: 
-- Distribute points across six core stats: YOU MAY SAVE CP Starting pool 75
+- Distribute points across six core stats: base stat values start at 8; you may spend CP to increase stats from 8 upward. Starting pool: 27 CP
   - Strength (STR)
   - Dexterity (DEX)
   - Constitution (CON)
@@ -45,9 +45,9 @@
 
 ## Character Creation Rules
 
-- **Starting CP:** 75 Character Points (CP).
+- **Starting CP:** 27 Character Points (CP).
 - **Stats:**
-  - Begin at 0.
+  - Begin at 8.
   - Minimum stat: 8
   - Maximum stat: 18
   - Cost: 1 CP = +1 stat point

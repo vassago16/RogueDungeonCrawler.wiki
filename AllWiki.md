@@ -630,9 +630,9 @@
 # Character Creation Steps
 ## Character Creation Rules
 
-- **Starting CP:** 75 CP
+- **Starting CP:** 27 CP
 - **Stats:**
-  - Begin at 0
+  - Begin at 8
   - Minimum: 8
   - Maximum: 18
   - Cost: 1 CP = +1 stat point
@@ -674,7 +674,7 @@
 
 ## Character Creation Rules
 
-- **Starting CP:** 75 Character Points (CP).
+- **Starting CP:** 27 Character Points (CP).
 - **Stats:**
   - Begin at 0.
   - Minimum stat: 8
