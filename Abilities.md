@@ -188,8 +188,8 @@
 <details><summary>☀ Faith Path</summary>
 
 <details><summary>☀ T1</summary>
-| Ability | Type | Cost | CD | Effect |
-|---|---|---|---|---|
+| Ability         | Type   | Cost | CD | Effect                     |
+|------------------|--------|------|----|----------------------------|
 | Radiant Spark | Action | 1 | 0 | 1d6 radiant |
 | Healing Touch | Action | 1 | 1 | Restore 1d6 HP |
 | Bless Light | Bonus | 1 | 1 | +1 to ally rolls 1 round |
