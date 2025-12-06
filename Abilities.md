@@ -274,6 +274,7 @@
 <details><summary>🜂 Stealth Path</summary>
 
 <details><summary>🜂 T1</summary>
+
 | Ability | Type | Cost | CD | Effect |
 |---|---|---|---|---|
 | Backstab | Action | 1 | 0 | +1d6 dmg vs unaware |
