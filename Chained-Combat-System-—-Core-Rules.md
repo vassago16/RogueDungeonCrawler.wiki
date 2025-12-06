@@ -581,14 +581,4 @@ Tier: 4 | Cost: 12 RP + 3 Mana  Release a sweeping arc of devastation. **15ft co
 
 ---
 
-# 🎮 Developer Notes
-
-Resolve system is now fully integrated. Techniques expand player style without class locking. Finishers produce cinematic peaks in combat.
-
-Next optional expansions:
-
-- Legendary Tier V Techniques
-- Technique Loot Scroll Drops
-- Visual Technique Cards for print/GitHub
-- Monster Counter Tables using same mechanics Tier: 4 | Cost: 10 RP + 3 Pool  Spin‑slash barrage → **apply Bleed 3** and force target prone.
 
