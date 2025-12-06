@@ -2,7 +2,7 @@
 
 <details><summary>☀ Faith Path</summary>
 
-<details><summary>☀ T1</summary>
+## <details><summary>☀ T1</summary>
 
 | Ability        | Type   | Cost | CD  | Effect                        |
 | -------------- | ------ | ---- | --- | ----------------------------- |
@@ -19,7 +19,7 @@
 
 </details>
 
-<details><summary>☀ T2</summary>
+## <details><summary>☀ T2</summary>
 
 | Ability         | Type   | Cost | CD  | Effect                |
 | --------------- | ------ | ---- | --- | --------------------- |
@@ -36,7 +36,7 @@
 
 </details>
 
-<details><summary>☀ T3</summary>
+## <details><summary>☀ T3</summary>
 
 | Ability          | Type   | Cost | CD  | Effect                   |
 | ---------------- | ------ | ---- | --- | ------------------------ |
