@@ -2,7 +2,8 @@
 
 <details><summary>🜂 Stealth Path</summary>
 
-<details><summary>🜂 T1</summary>
+## <details><summary>🜂 T1</summary>
+
 | Ability | Type | Cost | CD | Effect |
 |---|---|---|---|---|
 | Backstab | Action | 1 | 0 | +1d6 dmg vs unaware |
@@ -17,7 +18,8 @@
 | Quick Escape | Reaction | 1 | 1 | Move 10ft avoid AoO |
 </details>
 
-<details><summary>🜂 T2</summary>
+## <details><summary>🜂 T2</summary>
+
 | Chokehold | Action | 2 | 2 | Silence + restrain |
 | Smoke Bomb | Bonus | 2 | 2 | Create obscured area |
 | Garrote | Action | 2 | 2 | Suffocate grapple |
@@ -30,7 +32,8 @@
 | Ghost Touch | Move | 2 | 1 | Pass through door |
 </details>
 
-<details><summary>🜂 T3</summary>
+## <details><summary>🜂 T3</summary>
+
 | Shadow Clone | Action | 3 | 3 | Create illusory double |
 | Blackout | Bonus | 3 | 3 | Blindsight only |
 | Lethal Poison | Bonus | 3 | 3 | +2d6 poison |
