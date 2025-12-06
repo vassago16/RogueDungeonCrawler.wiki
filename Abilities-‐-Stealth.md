@@ -1,6 +1,4 @@
-<details><summary>🜂 Stealth Path</summary>
-
----
+# <details><summary>🜂 Stealth Path</summary>
 
 ## <details><summary>🜂 T1</summary>
 
@@ -21,7 +19,7 @@
 
 ---
 
-<details><summary>🜂 T2</summary>
+## <details><summary>🜂 T2</summary>
 
 | Ability         | Type    | Cost | CD | Effect                    |
 |-----------------|---------|------|----|---------------------------|
@@ -40,7 +38,7 @@
 
 ---
 
-<details><summary>🜂 T3</summary>
+## <details><summary>🜂 T3</summary>
 
 | Ability         | Type    | Cost | CD | Effect                     |
 |-----------------|---------|------|----|----------------------------|
@@ -59,7 +57,7 @@
 
 ---
 
-<details><summary>🜂 T4</summary>
+## <details><summary>🜂 T4</summary>
 
 | Ability         | Type    | Cost | CD | Effect                           |
 |-----------------|---------|------|----|----------------------------------|
