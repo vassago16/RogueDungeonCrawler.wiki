@@ -188,6 +188,7 @@
 <details><summary>☀ Faith Path</summary>
 
 <details><summary>☀ T1</summary>
+
 | Ability         | Type   | Cost | CD | Effect                     |
 |------------------|--------|------|----|----------------------------|
 | Radiant Spark | Action | 1 | 0 | 1d6 radiant |
@@ -203,6 +204,7 @@
 </details>
 
 <details><summary>☀ T2</summary>
+
 | Ability | Type | Cost | CD | Effect |
 |---|---|---|---|---|
 | Healing Wave | Action | 2 | 2 | Heal 2 targets 2d6 |
@@ -218,6 +220,7 @@
 </details>
 
 <details><summary>☀ T3</summary>
+
 | Ability | Type | Cost | CD | Effect |
 |---|---|---|---|---|
 | Greater Heal | Action | 3 | 3 | Heal 4d6 |
@@ -233,6 +236,7 @@
 </details>
 
 <details><summary>☀ T4</summary>
+
 | Ability | Type | Cost | CD | Effect |
 |---|---|---|---|---|
 | Resurrection | Action | 4 | 4 | Revive ally half HP |
@@ -248,6 +252,7 @@
 </details>
 
 <details><summary>☀ T5</summary>
+
 | Ability | Type | Cost | CD | Effect |
 |---|---|---|---|---|
 | True Resurrection | Action | 5 | 5 | Revive full HP |
@@ -284,6 +289,9 @@
 </details>
 
 <details><summary>🜂 T2</summary>
+
+| Ability | Type | Cost | CD | Effect |
+|---|---|---|---|---|
 | Chokehold | Action | 2 | 2 | Silence + restrain |
 | Smoke Bomb | Bonus | 2 | 2 | Create obscured area |
 | Garrote | Action | 2 | 2 | Suffocate grapple |
@@ -297,6 +305,9 @@
 </details>
 
 <details><summary>🜂 T3</summary>
+
+| Ability | Type | Cost | CD | Effect |
+|---|---|---|---|---|
 | Shadow Clone | Action | 3 | 3 | Create illusory double |
 | Blackout | Bonus | 3 | 3 | Blindsight only |
 | Lethal Poison | Bonus | 3 | 3 | +2d6 poison |
@@ -310,6 +321,9 @@
 </details>
 
 <details><summary>🜂 T4</summary>
+
+| Ability | Type | Cost | CD | Effect |
+|---|---|---|---|---|
 | Deathstrike | Action | 4 | 4 | Massive crit finisher |
 | Phantom Walk | Move | 4 | 3 | Intangible movement |
 | Toxic Bomb | Action | 4 | 4 | AoE poison cloud |
@@ -323,6 +337,9 @@
 </details>
 
 <details><summary>🜂 T5</summary>
+
+| Ability | Type | Cost | CD | Effect |
+|---|---|---|---|---|
 | Shadow God | Passive | 5 | — | Permanent invis in dim |
 | Nightfall | Action | 5 | 5 | Dark battlefield 3r |
 | Soul Poison | Action | 5 | 5 | Damage bypass hp |
