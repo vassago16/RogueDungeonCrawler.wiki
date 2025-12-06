@@ -155,3 +155,46 @@
 🌀 Traits: Returning Throw, Spin‑Cut<br>
 💠 Role: Style DPS / Mobile<br>
 🔸 Notes: Throw & move; recall auto‑reloads.<br>
+
+---
+
+## 🏆 Legendary Named Weapons — Tier 2 Growth Relics
+
+*Earned as boss drops. Each evolves when the wielder reaches a new Tier.*
+
+### **✦ Blood‑Oath Fang — Legendary Dagger** <br>
+
+🎯 Damage: 1d4 (Single) | ⚡ Flurry: 3×1d3<br>
+🌀 Traits: Vampiric Edge, Concealable<br>
+💠 Role: Assassin Relic<br>
+🔸 Passive: On kill → heal 1 HP.<br>
+🔸 Tier 2 Unlock: +10% crit chance on flurry hits.<br>
+🔸 Tier 3 Unlock: Critical hits apply **Bleed (2 dmg/turn)**.<br>
+🔸 Tier 4 Unlock: Flurry becomes **4×1d4**.<br>
+🔸 Tier 5 Ascended: Killing a bleeding enemy resets Action Pool by 1.<br>
+
+### **✦ Stormlash Greatblade — Legendary Greatsword** <br>
+
+🎯 Damage: 1d10 (Single)<br>
+💥 Strike: Thunder‑charged Cleave<br>
+🌀 Traits: Heavy, Stormbound<br>
+💠 Role: Burst / Execution Artifact<br>
+🔸 Passive: First hit each combat deals +2 lightning damage.<br>
+🔸 Tier 2 Unlock: Cleave hits one extra target (chain arcs).<br>
+🔸 Tier 3 Unlock: Overcharge deals **AoE shock burst (1d6)**.<br>
+🔸 Tier 4 Unlock: Crit causes **Stagger (lose 1 action)**.<br>
+🔸 Tier 5 Ascended: On kill → lightning jumps to enemy for **1d8**.<br>
+
+### **✦ Heartpiercer Bow — Legendary Longbow** <br>
+
+🎯 Damage: 1d8 (Single)<br>
+💥 Strike: Piercing Arrow Crit Engine<br>
+🌀 Traits: Deadeye, Bleedstack<br>
+💠 Role: Sniper Relic<br>
+🔸 Passive: Crits apply **Expose**, next attack vs target +2 to hit.<br>
+🔸 Tier 2 Unlock: Shots ignore half cover.<br>
+🔸 Tier 3 Unlock: Crit chance +10% at long range.<br>
+🔸 Tier 4 Unlock: On crit → deal **Bleed (3 dmg/turn)**.<br>
+🔸 Tier 5 Ascended: Once per rest fire **Heartseeker Arrow (3d10)** ignoring armor.<br>
+
+---
