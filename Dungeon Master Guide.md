@@ -278,9 +278,330 @@ roll_table(cat)
 severity = random(1,4)
 ```
 
-### **Macro 4 — Python Tool**
+## **6.4 Optional Difficulty Modifiers**
 
-A full Python script for hazard generation is included in the Dungeon Guide (canvas).
+These modules increase or decrease challenge level.
+
+### **Hard Mode**
+
+- Monsters +25% HP
+- +1 monster added to every encounter
+- Bosses gain an additional special attack
+- Pool regen capped at 1 per round
+
+### **Story Mode**
+
+- HP +25%
+- Pools regenerate 2 per round
+- Once-per-floor free revive at 1 HP
+
+### **Ironman Mode**
+
+- No retreats
+- No long rests
+- If drop to 0 HP → roll on Solo Death Table with disadvantage
+
+---
+
+## **6.5 Fog‑of‑War Exploration Module**
+
+A system for incremental room discovery.
+
+### **Rules**
+
+- Players may only see the current room + previous room.
+- Every exit must be chosen blind.
+- Traps trigger more often: +2 on trap tables.
+- Hidden treasures: 1-in-6 chance per room.
+
+### **Exploration Pressure**
+
+After **5 rooms without resting**:
+
+- All enemies gain +1 damage
+- All traps deal +1d6
+
+---
+
+## **6.6 Hybrid Class Module**
+
+Allows players to mix Paths.
+
+### **Rules**
+
+- Spend 3 CP to unlock a second Path.
+- You may take abilities from both Paths.
+- Pool calculations do not change.
+- Cross‑Path chains cost +1 pool.
+
+---
+
+## **6.7 Permadeath + Legacy System**
+
+If a character dies, a new character is created with inherited bonuses.
+
+### **Legacy Rewards**
+
+Roll 1d6:
+| d6 | Legacy Benefit |
+|----|----------------|
+| 1 | +1 permanent stat |
+| 2 | +1 HP/level |
+| 3 | +1 pool |
+| 4 | 1 free Tier‑1 ability |
+| 5 | Start with an extra item |
+| 6 | +2 initiative |
+
+A maximum of **3 legacy bonuses** can stack.
+
+---
+
+## **6.8 Encounter Intensity Modifier**
+
+A granular way to tune enemy aggression.
+
+| Level | Effect                                                    |
+| ----- | --------------------------------------------------------- |
+| 0     | Passive — enemies stay defensive                          |
+| 1     | Standard — normal behavior                                |
+| 2     | Aggressive — enemies prioritize weakest targets           |
+| 3     | Frenzy — enemies gain +1 attack and disadvantage on saves |
+
+---
+
+## **6.9 Environmental Hazard Tables**
+
+Environmental hazards add dynamic threats to dungeons, overworlds, and special regions. Each table is designed for quick use during room generation or to add situational pressure.
+
+---
+
+# **6.9.1 Terrain Hazards (1d12)**
+
+| d12 | Hazard           | Effect                                       |
+| --- | ---------------- | -------------------------------------------- |
+| 1   | Crumbling Floor  | DEX save 12 or fall prone (1d6 damage)       |
+| 2   | Razor Rocks      | Moving through deals 1d4 slashing            |
+| 3   | Sticky Sludge    | Movement halved; STR save 12 to escape       |
+| 4   | Deep Water       | Must swim; DEX checks at disadvantage        |
+| 5   | Burning Ground   | 1d6 fire/turn; DEX save 12 for half          |
+| 6   | Poison Spores    | CON save 13 or poisoned 1 minute             |
+| 7   | Ice Sheet        | DC 12 Acrobatics or fall prone               |
+| 8   | Heavy Fog        | Visibility 5 ft; ranged attacks disadvantage |
+| 9   | Arcane Wild Zone | Spells misfire on 1–5 (reroll target)        |
+| 10  | Abyssal Cracks   | Failed jump → fall (2d6 damage)              |
+| 11  | Haunted Winds    | WIS save 13 or frightened for 1 round        |
+| 12  | Gravity Flux     | Movement random (roll d4 for direction)      |
+
+---
+
+# **6.9.2 Weather Hazards (Outdoor or Ruined Zones) (1d10)**
+
+| d10 | Weather             | Effect                                                                 |
+| --- | ------------------- | ---------------------------------------------------------------------- |
+| 1   | Acid Rain           | 1d4 acid/turn; equipment suffers                                       |
+| 2   | Ash Storm           | Visibility 10 ft; ranged attacks −2                                    |
+| 3   | Lightning Storm     | Random strike each round (1 creature, 2d6 lightning, DEX save 13 half) |
+| 4   | Torrential Downpour | Movement halved; DEX saves −1                                          |
+| 5   | Freezing Cold       | CON save 12 or take 1 cold + exhaustion 1                              |
+| 6   | Scorching Heat      | CON save 12 or take 1 fire + exhaustion 1                              |
+| 7   | Gale Winds          | Flying impossible; ranged −4                                           |
+| 8   | Mudslide            | DEX save 15 or be moved 20 ft                                          |
+| 9   | Thick Mist          | Stealth +2, Perception −2                                              |
+| 10  | Meteor Shards       | Each round 5% chance of 3d6 bludgeoning                                |
+
+---
+
+# **6.9.3 Magical Hazards (1d20)**
+
+| d20 | Hazard            | Effect                                      |
+| --- | ----------------- | ------------------------------------------- |
+| 1   | Mana Surge        | Spell costs −1 pool (min 0)                 |
+| 2   | Mana Burn         | Spell costs +1 pool                         |
+| 3   | Arcane Echoes     | Spells cast last round repeat at half power |
+| 4   | Magic Silence     | Spellcasting impossible in this room        |
+| 5   | Time Warp         | Initiative reversed                         |
+| 6   | Slow Field        | Movement halved for all                     |
+| 7   | Haste Zone        | First action each round is free             |
+| 8   | Ethereal Leak     | Ghosts may appear (10% chance per round)    |
+| 9   | Wild Magic Pulse  | Roll on Wild Surge table                    |
+| 10  | Anti-Magic Well   | Magical abilities deal half damage          |
+| 11  | Astral Distortion | Teleportation misfires (wrong target)       |
+| 12  | Gravity Well      | STR save 14 or immobilized 1 round          |
+| 13  | Arcane Fire       | 2d6 fire to first spellcaster each round    |
+| 14  | Frost Aura        | 1 cold damage per round; DEX saves −1       |
+| 15  | Necrotic Mist     | 1d4 necrotic/round; healing halved          |
+| 16  | Radiant Pulse     | 1 radiant/round; undead take 1d6            |
+| 17  | Shadowfall        | Darkness; Stealth +3                        |
+| 18  | Mirror Zone       | Damage reflected 10% back to attacker       |
+| 19  | Polymorph Field   | Fail CON 15 → random beast for 1 round      |
+| 20  | Arcane Rift       | 5% chance/round of summoning a creature     |
+
+---
+
+# **6.9.4 Dungeon-Specific Hazards (1d12)**
+
+| d12 | Hazard             | Effect                                     |
+| --- | ------------------ | ------------------------------------------ |
+| 1   | Trapped Statues    | Shoot darts (1d6, DEX 13 half)             |
+| 2   | Rolling Boulder    | DEX save 15 or 2d10 bludgeoning            |
+| 3   | Collapsing Ceiling | 2d6; DEX save 13 half                      |
+| 4   | Mimic Door         | Door attacks (1d8 + grapple)               |
+| 5   | Animate Chains     | STR save 14 or restrained                  |
+| 6   | Phantom Bell       | Alerts all enemies nearby                  |
+| 7   | Curse Glyph        | WIS save 13 or −1 to all actions for 1 min |
+| 8   | Mana Drain Crystal | Pools regenerate at half rate              |
+| 9   | Soul Lanterns      | WIS save 14 or frightened                  |
+| 10  | Shifting Walls     | DC 12 to avoid being trapped               |
+| 11  | Sludge Pit         | Lose 1 action to escape                    |
+| 12  | Deathfog Vent      | CON save 15 or 2d6 poison                  |
+
+---
+
+# **6.9.5 Overworld Hazards (1d12)**
+
+| d12 | Hazard            | Effect                                  |
+| --- | ----------------- | --------------------------------------- |
+| 1   | Quicksand         | STR save 13 or restrained               |
+| 2   | Venomous Flora    | 1d4 poison, CON save 12 half            |
+| 3   | Predator Tracks   | Next encounter is an ambush             |
+| 4   | Cliff Drop        | DEX save 12 or take 2d6                 |
+| 5   | Dense Thicket     | Movement halved                         |
+| 6   | Spore Bloom       | Poisoned 1 minute                       |
+| 7   | Raging River      | STR save 14 or be swept 30 ft           |
+| 8   | Rolling Fog       | Stealth +2, Perception −2               |
+| 9   | Thorn Maze        | Movement costs double; 1 piercing/10 ft |
+| 10  | Ancient Wardstone | Area grants +1 AC                       |
+| 11  | Beast Howls       | Next encounter: beasts gain +1 attack   |
+| 12  | Sunken Ruin       | Hidden treasure 1-in-6 chance           |
+
+---
+
+If you’d like, I can also add:
+
+- **Hazard Severity Scaling (by Tier)**
+- **Hazard Templates for Biomes (Swamp, Arctic, Desert, Void)**
+- **Hazard Chain Events (multi-stage hazards)**
+- **ASCII hazard diagrams**
+
+## 6.10 Random Hazard Generator Macros
+
+Below are easy-to-use macros and small scripts you can drop into a GM tool (or run by hand) to generate random hazards from the tables above. Each macro follows the same pattern: **pick a category** → **roll the table** → **apply severity / scaling**.
+
+---
+
+### Macro 1 — Quick 2‑Roll Generator (GM-friendly)
+
+1. Roll **1d5** to choose category:
+   - **1:** Terrain (roll d12)
+   - **2:** Weather (roll d10)
+   - **3:** Magical (roll d20)
+   - **4:** Dungeon‑Specific (roll d12)
+   - **5:** Overworld (roll d12)
+2. Roll the indicated die and read the table entry.
+3. (Optional) Roll **severity**: 1d4 — 1=Minor, 2=Moderate, 3=Severe, 4=Cataclysmic. Apply effects by scaling damage / DCs up 1 step per severity.
+
+**Example (by hand):**
+
+- Roll 1d5 → 3 (Magical)
+- Roll d20 → 13 → Arcane Fire: 2d6 fire to first spellcaster each round
+- Roll severity d4 → 2 (Moderate) → increase damage to 3d6
+
+---
+
+### Macro 2 — Weighted Category (fine control)
+
+Use this when some biomes should favor certain hazard categories. Roll **1d100** and map ranges (example):
+
+- 01–40 Terrain
+- 41–60 Weather
+- 61–80 Magical
+- 81–90 Dungeon
+- 91–100 Overworld
+
+Then roll the appropriate subtable die.
+
+---
+
+### Macro 4 — Small Python Generator (copy & run locally)
+
+```python
+import random
+
+# paste or load the table lists from the guide
+terrain = [
+ "Crumbling Floor",
+ "Razor Rocks",
+ "Sticky Sludge",
+ "Deep Water",
+ "Burning Ground",
+ "Poison Spores",
+ "Ice Sheet",
+ "Heavy Fog",
+ "Arcane Wild Zone",
+ "Abyssal Cracks",
+ "Haunted Winds",
+ "Gravity Flux",
+]
+weather = [
+ "Acid Rain","Ash Storm","Lightning Storm","Torrential Downpour",
+ "Freezing Cold","Scorching Heat","Gale Winds","Mudslide",
+ "Thick Mist","Meteor Shards",
+]
+magical = [
+ "Mana Surge","Mana Burn","Arcane Echoes","Magic Silence","Time Warp",
+ "Slow Field","Haste Zone","Ethereal Leak","Wild Magic Pulse","Anti-Magic Well",
+ "Astral Distortion","Gravity Well","Arcane Fire","Frost Aura","Necrotic Mist",
+ "Radiant Pulse","Shadowfall","Mirror Zone","Polymorph Field","Arcane Rift",
+]
+dungeon = [
+ "Trapped Statues","Rolling Boulder","Collapsing Ceiling","Mimic Door","Animate Chains",
+ "Phantom Bell","Curse Glyph","Mana Drain Crystal","Soul Lanterns","Shifting Walls",
+ "Sludge Pit","Deathfog Vent",
+]
+overworld = [
+ "Quicksand","Venomous Flora","Predator Tracks","Cliff Drop","Dense Thicket",
+ "Spore Bloom","Raging River","Rolling Fog","Thorn Maze","Ancient Wardstone",
+ "Beast Howls","Sunken Ruin",
+]
+
+cat_roll = random.randint(1,5)
+if cat_roll == 1:
+  table = terrain
+elif cat_roll == 2:
+  table = weather
+elif cat_roll == 3:
+  table = magical
+elif cat_roll == 4:
+  table = dungeon
+else:
+  table = overworld
+
+entry = random.choice(table)
+severity = random.randint(1,4)
+print(f"Category: {['Terrain','Weather','Magical','Dungeon','Overworld'][cat_roll-1]}")
+print(f"Hazard: {entry}")
+print(f"Severity (1-4): {severity}")
+```
+
+---
+
+### Macro 5 — Severity Effects (recommended scaling)
+
+- **Minor (1):** Apply listed effect.
+- **Moderate (2):** +25% damage / +1 DC.
+- **Severe (3):** +50% damage / +2 DC, add secondary effect (e.g., ongoing damage).
+- **Cataclysmic (4):** Double damage, +3 DC, environment may change (collapse, persistent hazard).
+
+---
+
+### Integration Tips
+
+- **Tooltips:** When using a VTT, add a short tooltip explaining the hazard and suggested player actions.
+- **Flavor text:** Roll 1d6 for a short descriptor (e.g., "The wind smells of ozone", "The floor is slick with oil").
+- **Scaling:** For Tier-based scaling, reduce severity thresholds for higher tiers (e.g., roll 1d6 severity at Tier 3+).
+
+---
+
 
 ### **Macro 5 — Severity Scaling**
 
