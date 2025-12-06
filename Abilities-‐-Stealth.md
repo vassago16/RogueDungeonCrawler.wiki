@@ -2,7 +2,7 @@
 
 ---
 
-<details><summary>🜂 T1</summary>
+## <details><summary>🜂 T1</summary>
 
 | Ability        | Type    | Cost | CD | Effect                     |
 |----------------|---------|------|----|----------------------------|
