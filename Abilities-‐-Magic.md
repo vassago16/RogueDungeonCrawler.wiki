@@ -1,6 +1,5 @@
 ---
 
-<details><summary>✨ Magic Path</summary>
 
 ## <details><summary>✨ T1</summary>
 
