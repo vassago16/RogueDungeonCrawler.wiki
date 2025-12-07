@@ -1,1 +1,1 @@
-[Player Guide](/wiki/Merged-Consolidated)
+[Player Guide](../Merged-Consolidated)
