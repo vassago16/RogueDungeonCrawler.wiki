@@ -1,1 +1,1 @@
-[Player Guide](https://github.com/vassago16/RogueDungeonCrawler/wiki/Merged-Consolidated.md)
+[Player Guide](https://github.com/vassago16/RogueDungeonCrawler/wiki/Merged-Consolidated)
